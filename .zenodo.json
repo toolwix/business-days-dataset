@@ -1,7 +1,7 @@
 {
   "upload_type": "dataset",
   "title": "Business Days, Public Holidays and Payroll Calendar 2026-2030 (US, UK, Canada, Australia)",
-  "description": "<p>The number of business days (working days) in every month and year from 2026 to 2030, the observed national public holidays, and a payroll calendar (first and last business day of each month and quarter, weekly and biweekly Friday paydays moved off holidays) for six regions:</p><p>Source: ToolWix, <a href=\"https://toolwix.com/business-days-calculator/\">Business Days Calculator</a>. Dataset card, method and sources: README.md.</p>",
+  "description": "<p><a href=\"https://zenodo.org/badge/DOI/10.5281/zenodo.24710395.svg\">![DOI</a>](https://doi.org/10.5281/zenodo.24710395)</p><p>Source: ToolWix, <a href=\"https://toolwix.com/business-days-calculator/\">Business Days Calculator</a>. Dataset card, method and sources: README.md.</p>",
   "creators": [
     {
       "name": "ToolWix"

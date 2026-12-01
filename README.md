@@ -30,6 +30,8 @@ configs:
 
 # Business Days, Public Holidays and Payroll Calendar 2026-2030
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24710395.svg)](https://doi.org/10.5281/zenodo.24710395)
+
 The number of business days (working days) in every month and year from 2026 to 2030, the observed national public holidays, and a payroll calendar (first and last business day of each month and quarter, weekly and biweekly Friday paydays moved off holidays) for six regions:
 
 | Region id | Region |
@@ -110,6 +112,12 @@ Payroll columns:
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may use, share and adapt the data, including commercially, if you give credit. Please credit it as:
 
 > Source: ToolWix, [Business Days Calculator](https://toolwix.com/business-days-calculator/)
+
+## Citation
+
+Archived on Zenodo with a permanent DOI that always points to the latest version: [10.5281/zenodo.24710395](https://doi.org/10.5281/zenodo.24710395). Each release also has its own version DOI, listed on the Zenodo page.
+
+> ToolWix (2026). *Business Days, Public Holidays and Payroll Calendar 2026-2030 (US, UK, Canada, Australia)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24710395
 
 ## Updates
 
