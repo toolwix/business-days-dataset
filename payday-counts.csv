@@ -1,0 +1,31 @@
+year,region,region_name,fridays,has_53_fridays,weekly_paid_in_year,biweekly_a_first_payday,biweekly_a_scheduled,biweekly_a_paid_in_year,biweekly_b_first_payday,biweekly_b_scheduled,biweekly_b_paid_in_year,has_27_biweekly,weekly_paydays_moved,verified
+2026,us,United States (federal),52,false,53,2026-01-02,26,27,2026-01-09,26,26,false,3,true
+2027,us,United States (federal),53,true,52,2027-01-01,27,26,2027-01-08,26,26,true,4,false
+2028,us,United States (federal),52,false,52,2028-01-14,26,26,2028-01-07,26,26,false,1,false
+2029,us,United States (federal),52,false,52,2029-01-12,26,26,2029-01-05,26,26,false,0,false
+2030,us,United States (federal),52,false,52,2030-01-11,26,26,2030-01-04,26,26,false,0,false
+2026,uk-eng,United Kingdom: England and Wales,52,false,53,2026-01-02,26,27,2026-01-09,26,26,false,2,true
+2027,uk-eng,United Kingdom: England and Wales,53,true,52,2027-01-01,27,26,2027-01-08,26,26,true,2,false
+2028,uk-eng,United Kingdom: England and Wales,52,false,52,2028-01-14,26,26,2028-01-07,26,26,false,1,false
+2029,uk-eng,United Kingdom: England and Wales,52,false,52,2029-01-12,26,26,2029-01-05,26,26,false,1,false
+2030,uk-eng,United Kingdom: England and Wales,52,false,52,2030-01-11,26,26,2030-01-04,26,26,false,1,false
+2026,uk-sct,United Kingdom: Scotland,52,false,52,2026-01-02,26,26,2026-01-09,26,26,false,3,true
+2027,uk-sct,United Kingdom: Scotland,53,true,52,2027-01-01,27,26,2027-01-08,26,26,true,2,false
+2028,uk-sct,United Kingdom: Scotland,52,false,52,2028-01-14,26,26,2028-01-07,26,26,false,1,false
+2029,uk-sct,United Kingdom: Scotland,52,false,52,2029-01-12,26,26,2029-01-05,26,26,false,2,false
+2030,uk-sct,United Kingdom: Scotland,52,false,52,2030-01-11,26,26,2030-01-04,26,26,false,1,false
+2026,uk-ni,United Kingdom: Northern Ireland,52,false,53,2026-01-02,26,27,2026-01-09,26,26,false,2,true
+2027,uk-ni,United Kingdom: Northern Ireland,53,true,52,2027-01-01,27,26,2027-01-08,26,26,true,2,false
+2028,uk-ni,United Kingdom: Northern Ireland,52,false,52,2028-01-14,26,26,2028-01-07,26,26,false,2,false
+2029,uk-ni,United Kingdom: Northern Ireland,52,false,52,2029-01-12,26,26,2029-01-05,26,26,false,1,false
+2030,uk-ni,United Kingdom: Northern Ireland,52,false,52,2030-01-11,26,26,2030-01-04,26,26,false,2,false
+2026,ca-fed,Canada (federal),52,false,53,2026-01-02,26,27,2026-01-09,26,26,false,2,false
+2027,ca-fed,Canada (federal),53,true,52,2027-01-01,27,26,2027-01-08,26,26,true,2,false
+2028,ca-fed,Canada (federal),52,false,52,2028-01-14,26,26,2028-01-07,26,26,false,1,false
+2029,ca-fed,Canada (federal),52,false,52,2029-01-12,26,26,2029-01-05,26,26,false,1,false
+2030,ca-fed,Canada (federal),52,false,52,2030-01-11,26,26,2030-01-04,26,26,false,1,false
+2026,au-nat,Australia (national),52,false,53,2026-01-02,26,27,2026-01-09,26,26,false,2,false
+2027,au-nat,Australia (national),53,true,52,2027-01-01,27,26,2027-01-08,26,26,true,2,false
+2028,au-nat,Australia (national),52,false,52,2028-01-14,26,26,2028-01-07,26,26,false,1,false
+2029,au-nat,Australia (national),52,false,52,2029-01-12,26,26,2029-01-05,26,26,false,2,false
+2030,au-nat,Australia (national),52,false,52,2030-01-11,26,26,2030-01-04,26,26,false,1,false

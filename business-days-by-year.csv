@@ -1,0 +1,31 @@
+year,region,region_name,weekdays,holidays_on_weekdays,business_days,verified
+2026,us,United States (federal),261,11,250,true
+2026,uk-eng,United Kingdom: England and Wales,261,8,253,true
+2026,uk-sct,United Kingdom: Scotland,261,10,251,true
+2026,uk-ni,United Kingdom: Northern Ireland,261,10,251,true
+2026,ca-fed,Canada (federal),261,10,251,true
+2026,au-nat,Australia (national),261,6,255,false
+2027,us,United States (federal),261,12,249,true
+2027,uk-eng,United Kingdom: England and Wales,261,8,253,true
+2027,uk-sct,United Kingdom: Scotland,261,9,252,true
+2027,uk-ni,United Kingdom: Northern Ireland,261,10,251,true
+2027,ca-fed,Canada (federal),261,10,251,false
+2027,au-nat,Australia (national),261,6,255,false
+2028,us,United States (federal),260,10,250,false
+2028,uk-eng,United Kingdom: England and Wales,260,8,252,false
+2028,uk-sct,United Kingdom: Scotland,260,9,251,false
+2028,uk-ni,United Kingdom: Northern Ireland,260,10,250,false
+2028,ca-fed,Canada (federal),260,10,250,false
+2028,au-nat,Australia (national),260,7,253,false
+2029,us,United States (federal),261,11,250,false
+2029,uk-eng,United Kingdom: England and Wales,261,8,253,false
+2029,uk-sct,United Kingdom: Scotland,261,9,252,false
+2029,uk-ni,United Kingdom: Northern Ireland,261,10,251,false
+2029,ca-fed,Canada (federal),261,10,251,false
+2029,au-nat,Australia (national),261,7,254,false
+2030,us,United States (federal),261,11,250,false
+2030,uk-eng,United Kingdom: England and Wales,261,8,253,false
+2030,uk-sct,United Kingdom: Scotland,261,9,252,false
+2030,uk-ni,United Kingdom: Northern Ireland,261,10,251,false
+2030,ca-fed,Canada (federal),261,10,251,false
+2030,au-nat,Australia (national),261,7,254,false

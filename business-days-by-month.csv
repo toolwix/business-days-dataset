@@ -1,0 +1,361 @@
+year,month,month_name,region,region_name,weekdays,holidays_on_weekdays,business_days,verified
+2026,1,January,us,United States (federal),22,2,20,true
+2026,2,February,us,United States (federal),20,1,19,true
+2026,3,March,us,United States (federal),22,0,22,true
+2026,4,April,us,United States (federal),22,0,22,true
+2026,5,May,us,United States (federal),21,1,20,true
+2026,6,June,us,United States (federal),22,1,21,true
+2026,7,July,us,United States (federal),23,1,22,true
+2026,8,August,us,United States (federal),21,0,21,true
+2026,9,September,us,United States (federal),22,1,21,true
+2026,10,October,us,United States (federal),22,1,21,true
+2026,11,November,us,United States (federal),21,2,19,true
+2026,12,December,us,United States (federal),23,1,22,true
+2026,1,January,uk-eng,United Kingdom: England and Wales,22,1,21,true
+2026,2,February,uk-eng,United Kingdom: England and Wales,20,0,20,true
+2026,3,March,uk-eng,United Kingdom: England and Wales,22,0,22,true
+2026,4,April,uk-eng,United Kingdom: England and Wales,22,2,20,true
+2026,5,May,uk-eng,United Kingdom: England and Wales,21,2,19,true
+2026,6,June,uk-eng,United Kingdom: England and Wales,22,0,22,true
+2026,7,July,uk-eng,United Kingdom: England and Wales,23,0,23,true
+2026,8,August,uk-eng,United Kingdom: England and Wales,21,1,20,true
+2026,9,September,uk-eng,United Kingdom: England and Wales,22,0,22,true
+2026,10,October,uk-eng,United Kingdom: England and Wales,22,0,22,true
+2026,11,November,uk-eng,United Kingdom: England and Wales,21,0,21,true
+2026,12,December,uk-eng,United Kingdom: England and Wales,23,2,21,true
+2026,1,January,uk-sct,United Kingdom: Scotland,22,2,20,true
+2026,2,February,uk-sct,United Kingdom: Scotland,20,0,20,true
+2026,3,March,uk-sct,United Kingdom: Scotland,22,0,22,true
+2026,4,April,uk-sct,United Kingdom: Scotland,22,1,21,true
+2026,5,May,uk-sct,United Kingdom: Scotland,21,2,19,true
+2026,6,June,uk-sct,United Kingdom: Scotland,22,1,21,true
+2026,7,July,uk-sct,United Kingdom: Scotland,23,0,23,true
+2026,8,August,uk-sct,United Kingdom: Scotland,21,1,20,true
+2026,9,September,uk-sct,United Kingdom: Scotland,22,0,22,true
+2026,10,October,uk-sct,United Kingdom: Scotland,22,0,22,true
+2026,11,November,uk-sct,United Kingdom: Scotland,21,1,20,true
+2026,12,December,uk-sct,United Kingdom: Scotland,23,2,21,true
+2026,1,January,uk-ni,United Kingdom: Northern Ireland,22,1,21,true
+2026,2,February,uk-ni,United Kingdom: Northern Ireland,20,0,20,true
+2026,3,March,uk-ni,United Kingdom: Northern Ireland,22,1,21,true
+2026,4,April,uk-ni,United Kingdom: Northern Ireland,22,2,20,true
+2026,5,May,uk-ni,United Kingdom: Northern Ireland,21,2,19,true
+2026,6,June,uk-ni,United Kingdom: Northern Ireland,22,0,22,true
+2026,7,July,uk-ni,United Kingdom: Northern Ireland,23,1,22,true
+2026,8,August,uk-ni,United Kingdom: Northern Ireland,21,1,20,true
+2026,9,September,uk-ni,United Kingdom: Northern Ireland,22,0,22,true
+2026,10,October,uk-ni,United Kingdom: Northern Ireland,22,0,22,true
+2026,11,November,uk-ni,United Kingdom: Northern Ireland,21,0,21,true
+2026,12,December,uk-ni,United Kingdom: Northern Ireland,23,2,21,true
+2026,1,January,ca-fed,Canada (federal),22,1,21,true
+2026,2,February,ca-fed,Canada (federal),20,0,20,true
+2026,3,March,ca-fed,Canada (federal),22,0,22,true
+2026,4,April,ca-fed,Canada (federal),22,1,21,true
+2026,5,May,ca-fed,Canada (federal),21,1,20,true
+2026,6,June,ca-fed,Canada (federal),22,0,22,true
+2026,7,July,ca-fed,Canada (federal),23,1,22,true
+2026,8,August,ca-fed,Canada (federal),21,0,21,true
+2026,9,September,ca-fed,Canada (federal),22,2,20,true
+2026,10,October,ca-fed,Canada (federal),22,1,21,true
+2026,11,November,ca-fed,Canada (federal),21,1,20,true
+2026,12,December,ca-fed,Canada (federal),23,2,21,true
+2026,1,January,au-nat,Australia (national),22,2,20,false
+2026,2,February,au-nat,Australia (national),20,0,20,false
+2026,3,March,au-nat,Australia (national),22,0,22,false
+2026,4,April,au-nat,Australia (national),22,2,20,false
+2026,5,May,au-nat,Australia (national),21,0,21,false
+2026,6,June,au-nat,Australia (national),22,0,22,false
+2026,7,July,au-nat,Australia (national),23,0,23,false
+2026,8,August,au-nat,Australia (national),21,0,21,false
+2026,9,September,au-nat,Australia (national),22,0,22,false
+2026,10,October,au-nat,Australia (national),22,0,22,false
+2026,11,November,au-nat,Australia (national),21,0,21,false
+2026,12,December,au-nat,Australia (national),23,2,21,false
+2027,1,January,us,United States (federal),21,2,19,true
+2027,2,February,us,United States (federal),20,1,19,true
+2027,3,March,us,United States (federal),23,0,23,true
+2027,4,April,us,United States (federal),22,0,22,true
+2027,5,May,us,United States (federal),21,1,20,true
+2027,6,June,us,United States (federal),22,1,21,true
+2027,7,July,us,United States (federal),22,1,21,true
+2027,8,August,us,United States (federal),22,0,22,true
+2027,9,September,us,United States (federal),22,1,21,true
+2027,10,October,us,United States (federal),21,1,20,true
+2027,11,November,us,United States (federal),22,2,20,true
+2027,12,December,us,United States (federal),23,2,21,true
+2027,1,January,uk-eng,United Kingdom: England and Wales,21,1,20,true
+2027,2,February,uk-eng,United Kingdom: England and Wales,20,0,20,true
+2027,3,March,uk-eng,United Kingdom: England and Wales,23,2,21,true
+2027,4,April,uk-eng,United Kingdom: England and Wales,22,0,22,true
+2027,5,May,uk-eng,United Kingdom: England and Wales,21,2,19,true
+2027,6,June,uk-eng,United Kingdom: England and Wales,22,0,22,true
+2027,7,July,uk-eng,United Kingdom: England and Wales,22,0,22,true
+2027,8,August,uk-eng,United Kingdom: England and Wales,22,1,21,true
+2027,9,September,uk-eng,United Kingdom: England and Wales,22,0,22,true
+2027,10,October,uk-eng,United Kingdom: England and Wales,21,0,21,true
+2027,11,November,uk-eng,United Kingdom: England and Wales,22,0,22,true
+2027,12,December,uk-eng,United Kingdom: England and Wales,23,2,21,true
+2027,1,January,uk-sct,United Kingdom: Scotland,21,2,19,true
+2027,2,February,uk-sct,United Kingdom: Scotland,20,0,20,true
+2027,3,March,uk-sct,United Kingdom: Scotland,23,1,22,true
+2027,4,April,uk-sct,United Kingdom: Scotland,22,0,22,true
+2027,5,May,uk-sct,United Kingdom: Scotland,21,2,19,true
+2027,6,June,uk-sct,United Kingdom: Scotland,22,0,22,true
+2027,7,July,uk-sct,United Kingdom: Scotland,22,0,22,true
+2027,8,August,uk-sct,United Kingdom: Scotland,22,1,21,true
+2027,9,September,uk-sct,United Kingdom: Scotland,22,0,22,true
+2027,10,October,uk-sct,United Kingdom: Scotland,21,0,21,true
+2027,11,November,uk-sct,United Kingdom: Scotland,22,1,21,true
+2027,12,December,uk-sct,United Kingdom: Scotland,23,2,21,true
+2027,1,January,uk-ni,United Kingdom: Northern Ireland,21,1,20,true
+2027,2,February,uk-ni,United Kingdom: Northern Ireland,20,0,20,true
+2027,3,March,uk-ni,United Kingdom: Northern Ireland,23,3,20,true
+2027,4,April,uk-ni,United Kingdom: Northern Ireland,22,0,22,true
+2027,5,May,uk-ni,United Kingdom: Northern Ireland,21,2,19,true
+2027,6,June,uk-ni,United Kingdom: Northern Ireland,22,0,22,true
+2027,7,July,uk-ni,United Kingdom: Northern Ireland,22,1,21,true
+2027,8,August,uk-ni,United Kingdom: Northern Ireland,22,1,21,true
+2027,9,September,uk-ni,United Kingdom: Northern Ireland,22,0,22,true
+2027,10,October,uk-ni,United Kingdom: Northern Ireland,21,0,21,true
+2027,11,November,uk-ni,United Kingdom: Northern Ireland,22,0,22,true
+2027,12,December,uk-ni,United Kingdom: Northern Ireland,23,2,21,true
+2027,1,January,ca-fed,Canada (federal),21,1,20,false
+2027,2,February,ca-fed,Canada (federal),20,0,20,false
+2027,3,March,ca-fed,Canada (federal),23,1,22,false
+2027,4,April,ca-fed,Canada (federal),22,0,22,false
+2027,5,May,ca-fed,Canada (federal),21,1,20,false
+2027,6,June,ca-fed,Canada (federal),22,0,22,false
+2027,7,July,ca-fed,Canada (federal),22,1,21,false
+2027,8,August,ca-fed,Canada (federal),22,0,22,false
+2027,9,September,ca-fed,Canada (federal),22,2,20,false
+2027,10,October,ca-fed,Canada (federal),21,1,20,false
+2027,11,November,ca-fed,Canada (federal),22,1,21,false
+2027,12,December,ca-fed,Canada (federal),23,2,21,false
+2027,1,January,au-nat,Australia (national),21,2,19,false
+2027,2,February,au-nat,Australia (national),20,0,20,false
+2027,3,March,au-nat,Australia (national),23,2,21,false
+2027,4,April,au-nat,Australia (national),22,0,22,false
+2027,5,May,au-nat,Australia (national),21,0,21,false
+2027,6,June,au-nat,Australia (national),22,0,22,false
+2027,7,July,au-nat,Australia (national),22,0,22,false
+2027,8,August,au-nat,Australia (national),22,0,22,false
+2027,9,September,au-nat,Australia (national),22,0,22,false
+2027,10,October,au-nat,Australia (national),21,0,21,false
+2027,11,November,au-nat,Australia (national),22,0,22,false
+2027,12,December,au-nat,Australia (national),23,2,21,false
+2028,1,January,us,United States (federal),21,1,20,false
+2028,2,February,us,United States (federal),21,1,20,false
+2028,3,March,us,United States (federal),23,0,23,false
+2028,4,April,us,United States (federal),20,0,20,false
+2028,5,May,us,United States (federal),23,1,22,false
+2028,6,June,us,United States (federal),22,1,21,false
+2028,7,July,us,United States (federal),21,1,20,false
+2028,8,August,us,United States (federal),23,0,23,false
+2028,9,September,us,United States (federal),21,1,20,false
+2028,10,October,us,United States (federal),22,1,21,false
+2028,11,November,us,United States (federal),22,2,20,false
+2028,12,December,us,United States (federal),21,1,20,false
+2028,1,January,uk-eng,United Kingdom: England and Wales,21,1,20,false
+2028,2,February,uk-eng,United Kingdom: England and Wales,21,0,21,false
+2028,3,March,uk-eng,United Kingdom: England and Wales,23,0,23,false
+2028,4,April,uk-eng,United Kingdom: England and Wales,20,2,18,false
+2028,5,May,uk-eng,United Kingdom: England and Wales,23,2,21,false
+2028,6,June,uk-eng,United Kingdom: England and Wales,22,0,22,false
+2028,7,July,uk-eng,United Kingdom: England and Wales,21,0,21,false
+2028,8,August,uk-eng,United Kingdom: England and Wales,23,1,22,false
+2028,9,September,uk-eng,United Kingdom: England and Wales,21,0,21,false
+2028,10,October,uk-eng,United Kingdom: England and Wales,22,0,22,false
+2028,11,November,uk-eng,United Kingdom: England and Wales,22,0,22,false
+2028,12,December,uk-eng,United Kingdom: England and Wales,21,2,19,false
+2028,1,January,uk-sct,United Kingdom: Scotland,21,2,19,false
+2028,2,February,uk-sct,United Kingdom: Scotland,21,0,21,false
+2028,3,March,uk-sct,United Kingdom: Scotland,23,0,23,false
+2028,4,April,uk-sct,United Kingdom: Scotland,20,1,19,false
+2028,5,May,uk-sct,United Kingdom: Scotland,23,2,21,false
+2028,6,June,uk-sct,United Kingdom: Scotland,22,0,22,false
+2028,7,July,uk-sct,United Kingdom: Scotland,21,0,21,false
+2028,8,August,uk-sct,United Kingdom: Scotland,23,1,22,false
+2028,9,September,uk-sct,United Kingdom: Scotland,21,0,21,false
+2028,10,October,uk-sct,United Kingdom: Scotland,22,0,22,false
+2028,11,November,uk-sct,United Kingdom: Scotland,22,1,21,false
+2028,12,December,uk-sct,United Kingdom: Scotland,21,2,19,false
+2028,1,January,uk-ni,United Kingdom: Northern Ireland,21,1,20,false
+2028,2,February,uk-ni,United Kingdom: Northern Ireland,21,0,21,false
+2028,3,March,uk-ni,United Kingdom: Northern Ireland,23,1,22,false
+2028,4,April,uk-ni,United Kingdom: Northern Ireland,20,2,18,false
+2028,5,May,uk-ni,United Kingdom: Northern Ireland,23,2,21,false
+2028,6,June,uk-ni,United Kingdom: Northern Ireland,22,0,22,false
+2028,7,July,uk-ni,United Kingdom: Northern Ireland,21,1,20,false
+2028,8,August,uk-ni,United Kingdom: Northern Ireland,23,1,22,false
+2028,9,September,uk-ni,United Kingdom: Northern Ireland,21,0,21,false
+2028,10,October,uk-ni,United Kingdom: Northern Ireland,22,0,22,false
+2028,11,November,uk-ni,United Kingdom: Northern Ireland,22,0,22,false
+2028,12,December,uk-ni,United Kingdom: Northern Ireland,21,2,19,false
+2028,1,January,ca-fed,Canada (federal),21,1,20,false
+2028,2,February,ca-fed,Canada (federal),21,0,21,false
+2028,3,March,ca-fed,Canada (federal),23,0,23,false
+2028,4,April,ca-fed,Canada (federal),20,1,19,false
+2028,5,May,ca-fed,Canada (federal),23,1,22,false
+2028,6,June,ca-fed,Canada (federal),22,0,22,false
+2028,7,July,ca-fed,Canada (federal),21,1,20,false
+2028,8,August,ca-fed,Canada (federal),23,0,23,false
+2028,9,September,ca-fed,Canada (federal),21,1,20,false
+2028,10,October,ca-fed,Canada (federal),22,2,20,false
+2028,11,November,ca-fed,Canada (federal),22,1,21,false
+2028,12,December,ca-fed,Canada (federal),21,2,19,false
+2028,1,January,au-nat,Australia (national),21,2,19,false
+2028,2,February,au-nat,Australia (national),21,0,21,false
+2028,3,March,au-nat,Australia (national),23,0,23,false
+2028,4,April,au-nat,Australia (national),20,3,17,false
+2028,5,May,au-nat,Australia (national),23,0,23,false
+2028,6,June,au-nat,Australia (national),22,0,22,false
+2028,7,July,au-nat,Australia (national),21,0,21,false
+2028,8,August,au-nat,Australia (national),23,0,23,false
+2028,9,September,au-nat,Australia (national),21,0,21,false
+2028,10,October,au-nat,Australia (national),22,0,22,false
+2028,11,November,au-nat,Australia (national),22,0,22,false
+2028,12,December,au-nat,Australia (national),21,2,19,false
+2029,1,January,us,United States (federal),23,2,21,false
+2029,2,February,us,United States (federal),20,1,19,false
+2029,3,March,us,United States (federal),22,0,22,false
+2029,4,April,us,United States (federal),21,0,21,false
+2029,5,May,us,United States (federal),23,1,22,false
+2029,6,June,us,United States (federal),21,1,20,false
+2029,7,July,us,United States (federal),22,1,21,false
+2029,8,August,us,United States (federal),23,0,23,false
+2029,9,September,us,United States (federal),20,1,19,false
+2029,10,October,us,United States (federal),23,1,22,false
+2029,11,November,us,United States (federal),22,2,20,false
+2029,12,December,us,United States (federal),21,1,20,false
+2029,1,January,uk-eng,United Kingdom: England and Wales,23,1,22,false
+2029,2,February,uk-eng,United Kingdom: England and Wales,20,0,20,false
+2029,3,March,uk-eng,United Kingdom: England and Wales,22,1,21,false
+2029,4,April,uk-eng,United Kingdom: England and Wales,21,1,20,false
+2029,5,May,uk-eng,United Kingdom: England and Wales,23,2,21,false
+2029,6,June,uk-eng,United Kingdom: England and Wales,21,0,21,false
+2029,7,July,uk-eng,United Kingdom: England and Wales,22,0,22,false
+2029,8,August,uk-eng,United Kingdom: England and Wales,23,1,22,false
+2029,9,September,uk-eng,United Kingdom: England and Wales,20,0,20,false
+2029,10,October,uk-eng,United Kingdom: England and Wales,23,0,23,false
+2029,11,November,uk-eng,United Kingdom: England and Wales,22,0,22,false
+2029,12,December,uk-eng,United Kingdom: England and Wales,21,2,19,false
+2029,1,January,uk-sct,United Kingdom: Scotland,23,2,21,false
+2029,2,February,uk-sct,United Kingdom: Scotland,20,0,20,false
+2029,3,March,uk-sct,United Kingdom: Scotland,22,1,21,false
+2029,4,April,uk-sct,United Kingdom: Scotland,21,0,21,false
+2029,5,May,uk-sct,United Kingdom: Scotland,23,2,21,false
+2029,6,June,uk-sct,United Kingdom: Scotland,21,0,21,false
+2029,7,July,uk-sct,United Kingdom: Scotland,22,0,22,false
+2029,8,August,uk-sct,United Kingdom: Scotland,23,1,22,false
+2029,9,September,uk-sct,United Kingdom: Scotland,20,0,20,false
+2029,10,October,uk-sct,United Kingdom: Scotland,23,0,23,false
+2029,11,November,uk-sct,United Kingdom: Scotland,22,1,21,false
+2029,12,December,uk-sct,United Kingdom: Scotland,21,2,19,false
+2029,1,January,uk-ni,United Kingdom: Northern Ireland,23,1,22,false
+2029,2,February,uk-ni,United Kingdom: Northern Ireland,20,0,20,false
+2029,3,March,uk-ni,United Kingdom: Northern Ireland,22,2,20,false
+2029,4,April,uk-ni,United Kingdom: Northern Ireland,21,1,20,false
+2029,5,May,uk-ni,United Kingdom: Northern Ireland,23,2,21,false
+2029,6,June,uk-ni,United Kingdom: Northern Ireland,21,0,21,false
+2029,7,July,uk-ni,United Kingdom: Northern Ireland,22,1,21,false
+2029,8,August,uk-ni,United Kingdom: Northern Ireland,23,1,22,false
+2029,9,September,uk-ni,United Kingdom: Northern Ireland,20,0,20,false
+2029,10,October,uk-ni,United Kingdom: Northern Ireland,23,0,23,false
+2029,11,November,uk-ni,United Kingdom: Northern Ireland,22,0,22,false
+2029,12,December,uk-ni,United Kingdom: Northern Ireland,21,2,19,false
+2029,1,January,ca-fed,Canada (federal),23,1,22,false
+2029,2,February,ca-fed,Canada (federal),20,0,20,false
+2029,3,March,ca-fed,Canada (federal),22,1,21,false
+2029,4,April,ca-fed,Canada (federal),21,0,21,false
+2029,5,May,ca-fed,Canada (federal),23,1,22,false
+2029,6,June,ca-fed,Canada (federal),21,0,21,false
+2029,7,July,ca-fed,Canada (federal),22,1,21,false
+2029,8,August,ca-fed,Canada (federal),23,0,23,false
+2029,9,September,ca-fed,Canada (federal),20,1,19,false
+2029,10,October,ca-fed,Canada (federal),23,2,21,false
+2029,11,November,ca-fed,Canada (federal),22,1,21,false
+2029,12,December,ca-fed,Canada (federal),21,2,19,false
+2029,1,January,au-nat,Australia (national),23,2,21,false
+2029,2,February,au-nat,Australia (national),20,0,20,false
+2029,3,March,au-nat,Australia (national),22,1,21,false
+2029,4,April,au-nat,Australia (national),21,2,19,false
+2029,5,May,au-nat,Australia (national),23,0,23,false
+2029,6,June,au-nat,Australia (national),21,0,21,false
+2029,7,July,au-nat,Australia (national),22,0,22,false
+2029,8,August,au-nat,Australia (national),23,0,23,false
+2029,9,September,au-nat,Australia (national),20,0,20,false
+2029,10,October,au-nat,Australia (national),23,0,23,false
+2029,11,November,au-nat,Australia (national),22,0,22,false
+2029,12,December,au-nat,Australia (national),21,2,19,false
+2030,1,January,us,United States (federal),23,2,21,false
+2030,2,February,us,United States (federal),20,1,19,false
+2030,3,March,us,United States (federal),21,0,21,false
+2030,4,April,us,United States (federal),22,0,22,false
+2030,5,May,us,United States (federal),23,1,22,false
+2030,6,June,us,United States (federal),20,1,19,false
+2030,7,July,us,United States (federal),23,1,22,false
+2030,8,August,us,United States (federal),22,0,22,false
+2030,9,September,us,United States (federal),21,1,20,false
+2030,10,October,us,United States (federal),23,1,22,false
+2030,11,November,us,United States (federal),21,2,19,false
+2030,12,December,us,United States (federal),22,1,21,false
+2030,1,January,uk-eng,United Kingdom: England and Wales,23,1,22,false
+2030,2,February,uk-eng,United Kingdom: England and Wales,20,0,20,false
+2030,3,March,uk-eng,United Kingdom: England and Wales,21,0,21,false
+2030,4,April,uk-eng,United Kingdom: England and Wales,22,2,20,false
+2030,5,May,uk-eng,United Kingdom: England and Wales,23,2,21,false
+2030,6,June,uk-eng,United Kingdom: England and Wales,20,0,20,false
+2030,7,July,uk-eng,United Kingdom: England and Wales,23,0,23,false
+2030,8,August,uk-eng,United Kingdom: England and Wales,22,1,21,false
+2030,9,September,uk-eng,United Kingdom: England and Wales,21,0,21,false
+2030,10,October,uk-eng,United Kingdom: England and Wales,23,0,23,false
+2030,11,November,uk-eng,United Kingdom: England and Wales,21,0,21,false
+2030,12,December,uk-eng,United Kingdom: England and Wales,22,2,20,false
+2030,1,January,uk-sct,United Kingdom: Scotland,23,2,21,false
+2030,2,February,uk-sct,United Kingdom: Scotland,20,0,20,false
+2030,3,March,uk-sct,United Kingdom: Scotland,21,0,21,false
+2030,4,April,uk-sct,United Kingdom: Scotland,22,1,21,false
+2030,5,May,uk-sct,United Kingdom: Scotland,23,2,21,false
+2030,6,June,uk-sct,United Kingdom: Scotland,20,0,20,false
+2030,7,July,uk-sct,United Kingdom: Scotland,23,0,23,false
+2030,8,August,uk-sct,United Kingdom: Scotland,22,1,21,false
+2030,9,September,uk-sct,United Kingdom: Scotland,21,0,21,false
+2030,10,October,uk-sct,United Kingdom: Scotland,23,0,23,false
+2030,11,November,uk-sct,United Kingdom: Scotland,21,0,21,false
+2030,12,December,uk-sct,United Kingdom: Scotland,22,3,19,false
+2030,1,January,uk-ni,United Kingdom: Northern Ireland,23,1,22,false
+2030,2,February,uk-ni,United Kingdom: Northern Ireland,20,0,20,false
+2030,3,March,uk-ni,United Kingdom: Northern Ireland,21,1,20,false
+2030,4,April,uk-ni,United Kingdom: Northern Ireland,22,2,20,false
+2030,5,May,uk-ni,United Kingdom: Northern Ireland,23,2,21,false
+2030,6,June,uk-ni,United Kingdom: Northern Ireland,20,0,20,false
+2030,7,July,uk-ni,United Kingdom: Northern Ireland,23,1,22,false
+2030,8,August,uk-ni,United Kingdom: Northern Ireland,22,1,21,false
+2030,9,September,uk-ni,United Kingdom: Northern Ireland,21,0,21,false
+2030,10,October,uk-ni,United Kingdom: Northern Ireland,23,0,23,false
+2030,11,November,uk-ni,United Kingdom: Northern Ireland,21,0,21,false
+2030,12,December,uk-ni,United Kingdom: Northern Ireland,22,2,20,false
+2030,1,January,ca-fed,Canada (federal),23,1,22,false
+2030,2,February,ca-fed,Canada (federal),20,0,20,false
+2030,3,March,ca-fed,Canada (federal),21,0,21,false
+2030,4,April,ca-fed,Canada (federal),22,1,21,false
+2030,5,May,ca-fed,Canada (federal),23,1,22,false
+2030,6,June,ca-fed,Canada (federal),20,0,20,false
+2030,7,July,ca-fed,Canada (federal),23,1,22,false
+2030,8,August,ca-fed,Canada (federal),22,0,22,false
+2030,9,September,ca-fed,Canada (federal),21,2,19,false
+2030,10,October,ca-fed,Canada (federal),23,1,22,false
+2030,11,November,ca-fed,Canada (federal),21,1,20,false
+2030,12,December,ca-fed,Canada (federal),22,2,20,false
+2030,1,January,au-nat,Australia (national),23,2,21,false
+2030,2,February,au-nat,Australia (national),20,0,20,false
+2030,3,March,au-nat,Australia (national),21,0,21,false
+2030,4,April,au-nat,Australia (national),22,3,19,false
+2030,5,May,au-nat,Australia (national),23,0,23,false
+2030,6,June,au-nat,Australia (national),20,0,20,false
+2030,7,July,au-nat,Australia (national),23,0,23,false
+2030,8,August,au-nat,Australia (national),22,0,22,false
+2030,9,September,au-nat,Australia (national),21,0,21,false
+2030,10,October,au-nat,Australia (national),23,0,23,false
+2030,11,November,au-nat,Australia (national),21,0,21,false
+2030,12,December,au-nat,Australia (national),22,2,20,false

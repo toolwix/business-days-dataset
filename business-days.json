@@ -1,0 +1,3534 @@
+{
+  "source": "https://toolwix.com/business-days-calculator/",
+  "license": "CC-BY-4.0",
+  "weekend": [
+    "Saturday",
+    "Sunday"
+  ],
+  "checkedOn": "2026-11-30",
+  "verified": {
+    "us": [
+      2026,
+      2027
+    ],
+    "uk-eng": [
+      2026,
+      2027
+    ],
+    "uk-sct": [
+      2026,
+      2027
+    ],
+    "uk-ni": [
+      2026,
+      2027
+    ],
+    "ca-fed": [
+      2026
+    ],
+    "au-nat": []
+  },
+  "regions": [
+    {
+      "id": "us",
+      "name": "United States (federal)"
+    },
+    {
+      "id": "uk-eng",
+      "name": "United Kingdom: England and Wales"
+    },
+    {
+      "id": "uk-sct",
+      "name": "United Kingdom: Scotland"
+    },
+    {
+      "id": "uk-ni",
+      "name": "United Kingdom: Northern Ireland"
+    },
+    {
+      "id": "ca-fed",
+      "name": "Canada (federal)"
+    },
+    {
+      "id": "au-nat",
+      "name": "Australia (national)"
+    }
+  ],
+  "years": [
+    {
+      "year": 2026,
+      "regions": {
+        "us": {
+          "verified": true,
+          "weekdays": 261,
+          "businessDays": 250,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 22,
+              "businessDays": 20
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 19
+            },
+            {
+              "month": 3,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 4,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 5,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 6,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 7,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 8,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 9,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 10,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 11,
+              "weekdays": 21,
+              "businessDays": 19
+            },
+            {
+              "month": 12,
+              "weekdays": 23,
+              "businessDays": 22
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2026-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2026-01-19",
+              "name": "Martin Luther King Jr. Day",
+              "note": null
+            },
+            {
+              "date": "2026-02-16",
+              "name": "Washington's Birthday (Presidents' Day)",
+              "note": null
+            },
+            {
+              "date": "2026-05-25",
+              "name": "Memorial Day",
+              "note": null
+            },
+            {
+              "date": "2026-06-19",
+              "name": "Juneteenth National Independence Day",
+              "note": null
+            },
+            {
+              "date": "2026-07-03",
+              "name": "Independence Day",
+              "note": "Observed; falls on Sat 4 Jul 2026"
+            },
+            {
+              "date": "2026-09-07",
+              "name": "Labor Day",
+              "note": null
+            },
+            {
+              "date": "2026-10-12",
+              "name": "Columbus Day (Indigenous Peoples' Day)",
+              "note": null
+            },
+            {
+              "date": "2026-11-11",
+              "name": "Veterans Day",
+              "note": null
+            },
+            {
+              "date": "2026-11-26",
+              "name": "Thanksgiving Day",
+              "note": null
+            },
+            {
+              "date": "2026-12-25",
+              "name": "Christmas Day",
+              "note": null
+            }
+          ]
+        },
+        "uk-eng": {
+          "verified": true,
+          "weekdays": 261,
+          "businessDays": 253,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 3,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 4,
+              "weekdays": 22,
+              "businessDays": 20
+            },
+            {
+              "month": 5,
+              "weekdays": 21,
+              "businessDays": 19
+            },
+            {
+              "month": 6,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 7,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 8,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 9,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 10,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 11,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 12,
+              "weekdays": 23,
+              "businessDays": 21
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2026-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2026-04-03",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2026-04-06",
+              "name": "Easter Monday",
+              "note": null
+            },
+            {
+              "date": "2026-05-04",
+              "name": "Early May bank holiday",
+              "note": null
+            },
+            {
+              "date": "2026-05-25",
+              "name": "Spring bank holiday",
+              "note": null
+            },
+            {
+              "date": "2026-08-31",
+              "name": "Summer bank holiday",
+              "note": null
+            },
+            {
+              "date": "2026-12-25",
+              "name": "Christmas Day",
+              "note": null
+            },
+            {
+              "date": "2026-12-28",
+              "name": "Boxing Day",
+              "note": "Substitute day; falls on Sat 26 Dec 2026"
+            }
+          ]
+        },
+        "uk-sct": {
+          "verified": true,
+          "weekdays": 261,
+          "businessDays": 251,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 22,
+              "businessDays": 20
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 3,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 4,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 5,
+              "weekdays": 21,
+              "businessDays": 19
+            },
+            {
+              "month": 6,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 7,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 8,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 9,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 10,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 11,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 12,
+              "weekdays": 23,
+              "businessDays": 21
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2026-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2026-01-02",
+              "name": "2 January",
+              "note": null
+            },
+            {
+              "date": "2026-04-03",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2026-05-04",
+              "name": "Early May bank holiday",
+              "note": null
+            },
+            {
+              "date": "2026-05-25",
+              "name": "Spring bank holiday",
+              "note": null
+            },
+            {
+              "date": "2026-06-15",
+              "name": "World Cup bank holiday",
+              "note": null
+            },
+            {
+              "date": "2026-08-03",
+              "name": "Summer bank holiday",
+              "note": null
+            },
+            {
+              "date": "2026-11-30",
+              "name": "St Andrew's Day",
+              "note": null
+            },
+            {
+              "date": "2026-12-25",
+              "name": "Christmas Day",
+              "note": null
+            },
+            {
+              "date": "2026-12-28",
+              "name": "Boxing Day",
+              "note": "Substitute day; falls on Sat 26 Dec 2026"
+            }
+          ]
+        },
+        "uk-ni": {
+          "verified": true,
+          "weekdays": 261,
+          "businessDays": 251,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 3,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 4,
+              "weekdays": 22,
+              "businessDays": 20
+            },
+            {
+              "month": 5,
+              "weekdays": 21,
+              "businessDays": 19
+            },
+            {
+              "month": 6,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 7,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 8,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 9,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 10,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 11,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 12,
+              "weekdays": 23,
+              "businessDays": 21
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2026-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2026-03-17",
+              "name": "St Patrick's Day",
+              "note": null
+            },
+            {
+              "date": "2026-04-03",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2026-04-06",
+              "name": "Easter Monday",
+              "note": null
+            },
+            {
+              "date": "2026-05-04",
+              "name": "Early May bank holiday",
+              "note": null
+            },
+            {
+              "date": "2026-05-25",
+              "name": "Spring bank holiday",
+              "note": null
+            },
+            {
+              "date": "2026-07-13",
+              "name": "Battle of the Boyne (Orangemen's Day)",
+              "note": "Substitute day; falls on Sun 12 Jul 2026"
+            },
+            {
+              "date": "2026-08-31",
+              "name": "Summer bank holiday",
+              "note": null
+            },
+            {
+              "date": "2026-12-25",
+              "name": "Christmas Day",
+              "note": null
+            },
+            {
+              "date": "2026-12-28",
+              "name": "Boxing Day",
+              "note": "Substitute day; falls on Sat 26 Dec 2026"
+            }
+          ]
+        },
+        "ca-fed": {
+          "verified": true,
+          "weekdays": 261,
+          "businessDays": 251,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 3,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 4,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 5,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 6,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 7,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 8,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 9,
+              "weekdays": 22,
+              "businessDays": 20
+            },
+            {
+              "month": 10,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 11,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 12,
+              "weekdays": 23,
+              "businessDays": 21
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2026-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2026-04-03",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2026-05-18",
+              "name": "Victoria Day",
+              "note": null
+            },
+            {
+              "date": "2026-07-01",
+              "name": "Canada Day",
+              "note": null
+            },
+            {
+              "date": "2026-09-07",
+              "name": "Labour Day",
+              "note": null
+            },
+            {
+              "date": "2026-09-30",
+              "name": "National Day for Truth and Reconciliation",
+              "note": null
+            },
+            {
+              "date": "2026-10-12",
+              "name": "Thanksgiving",
+              "note": null
+            },
+            {
+              "date": "2026-11-11",
+              "name": "Remembrance Day",
+              "note": null
+            },
+            {
+              "date": "2026-12-25",
+              "name": "Christmas Day",
+              "note": null
+            },
+            {
+              "date": "2026-12-28",
+              "name": "Boxing Day",
+              "note": "Observed; falls on Sat 26 Dec 2026"
+            }
+          ]
+        },
+        "au-nat": {
+          "verified": false,
+          "weekdays": 261,
+          "businessDays": 255,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 22,
+              "businessDays": 20
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 3,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 4,
+              "weekdays": 22,
+              "businessDays": 20
+            },
+            {
+              "month": 5,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 6,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 7,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 8,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 9,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 10,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 11,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 12,
+              "weekdays": 23,
+              "businessDays": 21
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2026-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2026-01-26",
+              "name": "Australia Day",
+              "note": null
+            },
+            {
+              "date": "2026-04-03",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2026-04-06",
+              "name": "Easter Monday",
+              "note": null
+            },
+            {
+              "date": "2026-04-25",
+              "name": "Anzac Day",
+              "note": null
+            },
+            {
+              "date": "2026-12-25",
+              "name": "Christmas Day",
+              "note": null
+            },
+            {
+              "date": "2026-12-28",
+              "name": "Boxing Day",
+              "note": "Substitute day; falls on Sat 26 Dec 2026"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "year": 2027,
+      "regions": {
+        "us": {
+          "verified": true,
+          "weekdays": 261,
+          "businessDays": 249,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 21,
+              "businessDays": 19
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 19
+            },
+            {
+              "month": 3,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 4,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 5,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 6,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 7,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 8,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 9,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 10,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 11,
+              "weekdays": 22,
+              "businessDays": 20
+            },
+            {
+              "month": 12,
+              "weekdays": 23,
+              "businessDays": 21
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2027-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2027-01-18",
+              "name": "Martin Luther King Jr. Day",
+              "note": null
+            },
+            {
+              "date": "2027-02-15",
+              "name": "Washington's Birthday (Presidents' Day)",
+              "note": null
+            },
+            {
+              "date": "2027-05-31",
+              "name": "Memorial Day",
+              "note": null
+            },
+            {
+              "date": "2027-06-18",
+              "name": "Juneteenth National Independence Day",
+              "note": "Observed; falls on Sat 19 Jun 2027"
+            },
+            {
+              "date": "2027-07-05",
+              "name": "Independence Day",
+              "note": "Observed; falls on Sun 4 Jul 2027"
+            },
+            {
+              "date": "2027-09-06",
+              "name": "Labor Day",
+              "note": null
+            },
+            {
+              "date": "2027-10-11",
+              "name": "Columbus Day (Indigenous Peoples' Day)",
+              "note": null
+            },
+            {
+              "date": "2027-11-11",
+              "name": "Veterans Day",
+              "note": null
+            },
+            {
+              "date": "2027-11-25",
+              "name": "Thanksgiving Day",
+              "note": null
+            },
+            {
+              "date": "2027-12-24",
+              "name": "Christmas Day",
+              "note": "Observed; falls on Sat 25 Dec 2027"
+            },
+            {
+              "date": "2027-12-31",
+              "name": "New Year's Day",
+              "note": "Observed; falls on Sat 1 Jan 2028"
+            }
+          ]
+        },
+        "uk-eng": {
+          "verified": true,
+          "weekdays": 261,
+          "businessDays": 253,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 3,
+              "weekdays": 23,
+              "businessDays": 21
+            },
+            {
+              "month": 4,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 5,
+              "weekdays": 21,
+              "businessDays": 19
+            },
+            {
+              "month": 6,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 7,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 8,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 9,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 10,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 11,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 12,
+              "weekdays": 23,
+              "businessDays": 21
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2027-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2027-03-26",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2027-03-29",
+              "name": "Easter Monday",
+              "note": null
+            },
+            {
+              "date": "2027-05-03",
+              "name": "Early May bank holiday",
+              "note": null
+            },
+            {
+              "date": "2027-05-31",
+              "name": "Spring bank holiday",
+              "note": null
+            },
+            {
+              "date": "2027-08-30",
+              "name": "Summer bank holiday",
+              "note": null
+            },
+            {
+              "date": "2027-12-27",
+              "name": "Christmas Day",
+              "note": "Substitute day; falls on Sat 25 Dec 2027"
+            },
+            {
+              "date": "2027-12-28",
+              "name": "Boxing Day",
+              "note": "Substitute day; falls on Sun 26 Dec 2027"
+            }
+          ]
+        },
+        "uk-sct": {
+          "verified": true,
+          "weekdays": 261,
+          "businessDays": 252,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 21,
+              "businessDays": 19
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 3,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 4,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 5,
+              "weekdays": 21,
+              "businessDays": 19
+            },
+            {
+              "month": 6,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 7,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 8,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 9,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 10,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 11,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 12,
+              "weekdays": 23,
+              "businessDays": 21
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2027-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2027-01-04",
+              "name": "2 January",
+              "note": "Substitute day; falls on Sat 2 Jan 2027"
+            },
+            {
+              "date": "2027-03-26",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2027-05-03",
+              "name": "Early May bank holiday",
+              "note": null
+            },
+            {
+              "date": "2027-05-31",
+              "name": "Spring bank holiday",
+              "note": null
+            },
+            {
+              "date": "2027-08-02",
+              "name": "Summer bank holiday",
+              "note": null
+            },
+            {
+              "date": "2027-11-30",
+              "name": "St Andrew's Day",
+              "note": null
+            },
+            {
+              "date": "2027-12-27",
+              "name": "Christmas Day",
+              "note": "Substitute day; falls on Sat 25 Dec 2027"
+            },
+            {
+              "date": "2027-12-28",
+              "name": "Boxing Day",
+              "note": "Substitute day; falls on Sun 26 Dec 2027"
+            }
+          ]
+        },
+        "uk-ni": {
+          "verified": true,
+          "weekdays": 261,
+          "businessDays": 251,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 3,
+              "weekdays": 23,
+              "businessDays": 20
+            },
+            {
+              "month": 4,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 5,
+              "weekdays": 21,
+              "businessDays": 19
+            },
+            {
+              "month": 6,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 7,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 8,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 9,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 10,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 11,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 12,
+              "weekdays": 23,
+              "businessDays": 21
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2027-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2027-03-17",
+              "name": "St Patrick's Day",
+              "note": null
+            },
+            {
+              "date": "2027-03-26",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2027-03-29",
+              "name": "Easter Monday",
+              "note": null
+            },
+            {
+              "date": "2027-05-03",
+              "name": "Early May bank holiday",
+              "note": null
+            },
+            {
+              "date": "2027-05-31",
+              "name": "Spring bank holiday",
+              "note": null
+            },
+            {
+              "date": "2027-07-12",
+              "name": "Battle of the Boyne (Orangemen's Day)",
+              "note": null
+            },
+            {
+              "date": "2027-08-30",
+              "name": "Summer bank holiday",
+              "note": null
+            },
+            {
+              "date": "2027-12-27",
+              "name": "Christmas Day",
+              "note": "Substitute day; falls on Sat 25 Dec 2027"
+            },
+            {
+              "date": "2027-12-28",
+              "name": "Boxing Day",
+              "note": "Substitute day; falls on Sun 26 Dec 2027"
+            }
+          ]
+        },
+        "ca-fed": {
+          "verified": false,
+          "weekdays": 261,
+          "businessDays": 251,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 3,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 4,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 5,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 6,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 7,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 8,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 9,
+              "weekdays": 22,
+              "businessDays": 20
+            },
+            {
+              "month": 10,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 11,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 12,
+              "weekdays": 23,
+              "businessDays": 21
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2027-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2027-03-26",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2027-05-24",
+              "name": "Victoria Day",
+              "note": null
+            },
+            {
+              "date": "2027-07-01",
+              "name": "Canada Day",
+              "note": null
+            },
+            {
+              "date": "2027-09-06",
+              "name": "Labour Day",
+              "note": null
+            },
+            {
+              "date": "2027-09-30",
+              "name": "National Day for Truth and Reconciliation",
+              "note": null
+            },
+            {
+              "date": "2027-10-11",
+              "name": "Thanksgiving",
+              "note": null
+            },
+            {
+              "date": "2027-11-11",
+              "name": "Remembrance Day",
+              "note": null
+            },
+            {
+              "date": "2027-12-27",
+              "name": "Christmas Day",
+              "note": "Observed; falls on Sat 25 Dec 2027"
+            },
+            {
+              "date": "2027-12-28",
+              "name": "Boxing Day",
+              "note": "Observed; falls on Sun 26 Dec 2027"
+            }
+          ]
+        },
+        "au-nat": {
+          "verified": false,
+          "weekdays": 261,
+          "businessDays": 255,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 21,
+              "businessDays": 19
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 3,
+              "weekdays": 23,
+              "businessDays": 21
+            },
+            {
+              "month": 4,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 5,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 6,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 7,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 8,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 9,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 10,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 11,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 12,
+              "weekdays": 23,
+              "businessDays": 21
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2027-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2027-01-26",
+              "name": "Australia Day",
+              "note": null
+            },
+            {
+              "date": "2027-03-26",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2027-03-29",
+              "name": "Easter Monday",
+              "note": null
+            },
+            {
+              "date": "2027-04-25",
+              "name": "Anzac Day",
+              "note": null
+            },
+            {
+              "date": "2027-12-27",
+              "name": "Christmas Day",
+              "note": "Substitute day; falls on Sat 25 Dec 2027"
+            },
+            {
+              "date": "2027-12-28",
+              "name": "Boxing Day",
+              "note": "Substitute day; falls on Sun 26 Dec 2027"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "year": 2028,
+      "regions": {
+        "us": {
+          "verified": false,
+          "weekdays": 260,
+          "businessDays": 250,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 2,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 3,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 4,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 5,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 6,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 7,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 8,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 9,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 10,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 11,
+              "weekdays": 22,
+              "businessDays": 20
+            },
+            {
+              "month": 12,
+              "weekdays": 21,
+              "businessDays": 20
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2028-01-17",
+              "name": "Martin Luther King Jr. Day",
+              "note": null
+            },
+            {
+              "date": "2028-02-21",
+              "name": "Washington's Birthday (Presidents' Day)",
+              "note": null
+            },
+            {
+              "date": "2028-05-29",
+              "name": "Memorial Day",
+              "note": null
+            },
+            {
+              "date": "2028-06-19",
+              "name": "Juneteenth National Independence Day",
+              "note": null
+            },
+            {
+              "date": "2028-07-04",
+              "name": "Independence Day",
+              "note": null
+            },
+            {
+              "date": "2028-09-04",
+              "name": "Labor Day",
+              "note": null
+            },
+            {
+              "date": "2028-10-09",
+              "name": "Columbus Day (Indigenous Peoples' Day)",
+              "note": null
+            },
+            {
+              "date": "2028-11-10",
+              "name": "Veterans Day",
+              "note": "Observed; falls on Sat 11 Nov 2028"
+            },
+            {
+              "date": "2028-11-23",
+              "name": "Thanksgiving Day",
+              "note": null
+            },
+            {
+              "date": "2028-12-25",
+              "name": "Christmas Day",
+              "note": null
+            }
+          ]
+        },
+        "uk-eng": {
+          "verified": false,
+          "weekdays": 260,
+          "businessDays": 252,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 2,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 3,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 4,
+              "weekdays": 20,
+              "businessDays": 18
+            },
+            {
+              "month": 5,
+              "weekdays": 23,
+              "businessDays": 21
+            },
+            {
+              "month": 6,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 7,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 8,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 9,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 10,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 11,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 12,
+              "weekdays": 21,
+              "businessDays": 19
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2028-01-03",
+              "name": "New Year's Day",
+              "note": "Substitute day; falls on Sat 1 Jan 2028"
+            },
+            {
+              "date": "2028-04-14",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2028-04-17",
+              "name": "Easter Monday",
+              "note": null
+            },
+            {
+              "date": "2028-05-01",
+              "name": "Early May bank holiday",
+              "note": null
+            },
+            {
+              "date": "2028-05-29",
+              "name": "Spring bank holiday",
+              "note": null
+            },
+            {
+              "date": "2028-08-28",
+              "name": "Summer bank holiday",
+              "note": null
+            },
+            {
+              "date": "2028-12-25",
+              "name": "Christmas Day",
+              "note": null
+            },
+            {
+              "date": "2028-12-26",
+              "name": "Boxing Day",
+              "note": null
+            }
+          ]
+        },
+        "uk-sct": {
+          "verified": false,
+          "weekdays": 260,
+          "businessDays": 251,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 21,
+              "businessDays": 19
+            },
+            {
+              "month": 2,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 3,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 4,
+              "weekdays": 20,
+              "businessDays": 19
+            },
+            {
+              "month": 5,
+              "weekdays": 23,
+              "businessDays": 21
+            },
+            {
+              "month": 6,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 7,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 8,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 9,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 10,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 11,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 12,
+              "weekdays": 21,
+              "businessDays": 19
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2028-01-03",
+              "name": "New Year's Day",
+              "note": "Substitute day; falls on Sat 1 Jan 2028"
+            },
+            {
+              "date": "2028-01-04",
+              "name": "2 January",
+              "note": "Substitute day; falls on Sun 2 Jan 2028"
+            },
+            {
+              "date": "2028-04-14",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2028-05-01",
+              "name": "Early May bank holiday",
+              "note": null
+            },
+            {
+              "date": "2028-05-29",
+              "name": "Spring bank holiday",
+              "note": null
+            },
+            {
+              "date": "2028-08-07",
+              "name": "Summer bank holiday",
+              "note": null
+            },
+            {
+              "date": "2028-11-30",
+              "name": "St Andrew's Day",
+              "note": null
+            },
+            {
+              "date": "2028-12-25",
+              "name": "Christmas Day",
+              "note": null
+            },
+            {
+              "date": "2028-12-26",
+              "name": "Boxing Day",
+              "note": null
+            }
+          ]
+        },
+        "uk-ni": {
+          "verified": false,
+          "weekdays": 260,
+          "businessDays": 250,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 2,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 3,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 4,
+              "weekdays": 20,
+              "businessDays": 18
+            },
+            {
+              "month": 5,
+              "weekdays": 23,
+              "businessDays": 21
+            },
+            {
+              "month": 6,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 7,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 8,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 9,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 10,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 11,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 12,
+              "weekdays": 21,
+              "businessDays": 19
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2028-01-03",
+              "name": "New Year's Day",
+              "note": "Substitute day; falls on Sat 1 Jan 2028"
+            },
+            {
+              "date": "2028-03-17",
+              "name": "St Patrick's Day",
+              "note": null
+            },
+            {
+              "date": "2028-04-14",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2028-04-17",
+              "name": "Easter Monday",
+              "note": null
+            },
+            {
+              "date": "2028-05-01",
+              "name": "Early May bank holiday",
+              "note": null
+            },
+            {
+              "date": "2028-05-29",
+              "name": "Spring bank holiday",
+              "note": null
+            },
+            {
+              "date": "2028-07-12",
+              "name": "Battle of the Boyne (Orangemen's Day)",
+              "note": null
+            },
+            {
+              "date": "2028-08-28",
+              "name": "Summer bank holiday",
+              "note": null
+            },
+            {
+              "date": "2028-12-25",
+              "name": "Christmas Day",
+              "note": null
+            },
+            {
+              "date": "2028-12-26",
+              "name": "Boxing Day",
+              "note": null
+            }
+          ]
+        },
+        "ca-fed": {
+          "verified": false,
+          "weekdays": 260,
+          "businessDays": 250,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 2,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 3,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 4,
+              "weekdays": 20,
+              "businessDays": 19
+            },
+            {
+              "month": 5,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 6,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 7,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 8,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 9,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 10,
+              "weekdays": 22,
+              "businessDays": 20
+            },
+            {
+              "month": 11,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 12,
+              "weekdays": 21,
+              "businessDays": 19
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2028-01-03",
+              "name": "New Year's Day",
+              "note": "Observed; falls on Sat 1 Jan 2028"
+            },
+            {
+              "date": "2028-04-14",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2028-05-22",
+              "name": "Victoria Day",
+              "note": null
+            },
+            {
+              "date": "2028-07-03",
+              "name": "Canada Day",
+              "note": "Observed; falls on Sat 1 Jul 2028"
+            },
+            {
+              "date": "2028-09-04",
+              "name": "Labour Day",
+              "note": null
+            },
+            {
+              "date": "2028-10-02",
+              "name": "National Day for Truth and Reconciliation",
+              "note": "Observed; falls on Sat 30 Sep 2028"
+            },
+            {
+              "date": "2028-10-09",
+              "name": "Thanksgiving",
+              "note": null
+            },
+            {
+              "date": "2028-11-13",
+              "name": "Remembrance Day",
+              "note": "Observed; falls on Sat 11 Nov 2028"
+            },
+            {
+              "date": "2028-12-25",
+              "name": "Christmas Day",
+              "note": null
+            },
+            {
+              "date": "2028-12-26",
+              "name": "Boxing Day",
+              "note": null
+            }
+          ]
+        },
+        "au-nat": {
+          "verified": false,
+          "weekdays": 260,
+          "businessDays": 253,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 21,
+              "businessDays": 19
+            },
+            {
+              "month": 2,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 3,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 4,
+              "weekdays": 20,
+              "businessDays": 17
+            },
+            {
+              "month": 5,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 6,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 7,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 8,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 9,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 10,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 11,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 12,
+              "weekdays": 21,
+              "businessDays": 19
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2028-01-03",
+              "name": "New Year's Day",
+              "note": "Substitute day; falls on Sat 1 Jan 2028"
+            },
+            {
+              "date": "2028-01-26",
+              "name": "Australia Day",
+              "note": null
+            },
+            {
+              "date": "2028-04-14",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2028-04-17",
+              "name": "Easter Monday",
+              "note": null
+            },
+            {
+              "date": "2028-04-25",
+              "name": "Anzac Day",
+              "note": null
+            },
+            {
+              "date": "2028-12-25",
+              "name": "Christmas Day",
+              "note": null
+            },
+            {
+              "date": "2028-12-26",
+              "name": "Boxing Day",
+              "note": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "year": 2029,
+      "regions": {
+        "us": {
+          "verified": false,
+          "weekdays": 261,
+          "businessDays": 250,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 23,
+              "businessDays": 21
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 19
+            },
+            {
+              "month": 3,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 4,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 5,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 6,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 7,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 8,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 9,
+              "weekdays": 20,
+              "businessDays": 19
+            },
+            {
+              "month": 10,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 11,
+              "weekdays": 22,
+              "businessDays": 20
+            },
+            {
+              "month": 12,
+              "weekdays": 21,
+              "businessDays": 20
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2029-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2029-01-15",
+              "name": "Martin Luther King Jr. Day",
+              "note": null
+            },
+            {
+              "date": "2029-02-19",
+              "name": "Washington's Birthday (Presidents' Day)",
+              "note": null
+            },
+            {
+              "date": "2029-05-28",
+              "name": "Memorial Day",
+              "note": null
+            },
+            {
+              "date": "2029-06-19",
+              "name": "Juneteenth National Independence Day",
+              "note": null
+            },
+            {
+              "date": "2029-07-04",
+              "name": "Independence Day",
+              "note": null
+            },
+            {
+              "date": "2029-09-03",
+              "name": "Labor Day",
+              "note": null
+            },
+            {
+              "date": "2029-10-08",
+              "name": "Columbus Day (Indigenous Peoples' Day)",
+              "note": null
+            },
+            {
+              "date": "2029-11-12",
+              "name": "Veterans Day",
+              "note": "Observed; falls on Sun 11 Nov 2029"
+            },
+            {
+              "date": "2029-11-22",
+              "name": "Thanksgiving Day",
+              "note": null
+            },
+            {
+              "date": "2029-12-25",
+              "name": "Christmas Day",
+              "note": null
+            }
+          ]
+        },
+        "uk-eng": {
+          "verified": false,
+          "weekdays": 261,
+          "businessDays": 253,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 3,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 4,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 5,
+              "weekdays": 23,
+              "businessDays": 21
+            },
+            {
+              "month": 6,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 7,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 8,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 9,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 10,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 11,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 12,
+              "weekdays": 21,
+              "businessDays": 19
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2029-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2029-03-30",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2029-04-02",
+              "name": "Easter Monday",
+              "note": null
+            },
+            {
+              "date": "2029-05-07",
+              "name": "Early May bank holiday",
+              "note": null
+            },
+            {
+              "date": "2029-05-28",
+              "name": "Spring bank holiday",
+              "note": null
+            },
+            {
+              "date": "2029-08-27",
+              "name": "Summer bank holiday",
+              "note": null
+            },
+            {
+              "date": "2029-12-25",
+              "name": "Christmas Day",
+              "note": null
+            },
+            {
+              "date": "2029-12-26",
+              "name": "Boxing Day",
+              "note": null
+            }
+          ]
+        },
+        "uk-sct": {
+          "verified": false,
+          "weekdays": 261,
+          "businessDays": 252,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 23,
+              "businessDays": 21
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 3,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 4,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 5,
+              "weekdays": 23,
+              "businessDays": 21
+            },
+            {
+              "month": 6,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 7,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 8,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 9,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 10,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 11,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 12,
+              "weekdays": 21,
+              "businessDays": 19
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2029-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2029-01-02",
+              "name": "2 January",
+              "note": null
+            },
+            {
+              "date": "2029-03-30",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2029-05-07",
+              "name": "Early May bank holiday",
+              "note": null
+            },
+            {
+              "date": "2029-05-28",
+              "name": "Spring bank holiday",
+              "note": null
+            },
+            {
+              "date": "2029-08-06",
+              "name": "Summer bank holiday",
+              "note": null
+            },
+            {
+              "date": "2029-11-30",
+              "name": "St Andrew's Day",
+              "note": null
+            },
+            {
+              "date": "2029-12-25",
+              "name": "Christmas Day",
+              "note": null
+            },
+            {
+              "date": "2029-12-26",
+              "name": "Boxing Day",
+              "note": null
+            }
+          ]
+        },
+        "uk-ni": {
+          "verified": false,
+          "weekdays": 261,
+          "businessDays": 251,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 3,
+              "weekdays": 22,
+              "businessDays": 20
+            },
+            {
+              "month": 4,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 5,
+              "weekdays": 23,
+              "businessDays": 21
+            },
+            {
+              "month": 6,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 7,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 8,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 9,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 10,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 11,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 12,
+              "weekdays": 21,
+              "businessDays": 19
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2029-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2029-03-19",
+              "name": "St Patrick's Day",
+              "note": "Substitute day; falls on Sat 17 Mar 2029"
+            },
+            {
+              "date": "2029-03-30",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2029-04-02",
+              "name": "Easter Monday",
+              "note": null
+            },
+            {
+              "date": "2029-05-07",
+              "name": "Early May bank holiday",
+              "note": null
+            },
+            {
+              "date": "2029-05-28",
+              "name": "Spring bank holiday",
+              "note": null
+            },
+            {
+              "date": "2029-07-12",
+              "name": "Battle of the Boyne (Orangemen's Day)",
+              "note": null
+            },
+            {
+              "date": "2029-08-27",
+              "name": "Summer bank holiday",
+              "note": null
+            },
+            {
+              "date": "2029-12-25",
+              "name": "Christmas Day",
+              "note": null
+            },
+            {
+              "date": "2029-12-26",
+              "name": "Boxing Day",
+              "note": null
+            }
+          ]
+        },
+        "ca-fed": {
+          "verified": false,
+          "weekdays": 261,
+          "businessDays": 251,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 3,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 4,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 5,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 6,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 7,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 8,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 9,
+              "weekdays": 20,
+              "businessDays": 19
+            },
+            {
+              "month": 10,
+              "weekdays": 23,
+              "businessDays": 21
+            },
+            {
+              "month": 11,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 12,
+              "weekdays": 21,
+              "businessDays": 19
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2029-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2029-03-30",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2029-05-21",
+              "name": "Victoria Day",
+              "note": null
+            },
+            {
+              "date": "2029-07-02",
+              "name": "Canada Day",
+              "note": "Observed; falls on Sun 1 Jul 2029"
+            },
+            {
+              "date": "2029-09-03",
+              "name": "Labour Day",
+              "note": null
+            },
+            {
+              "date": "2029-10-01",
+              "name": "National Day for Truth and Reconciliation",
+              "note": "Observed; falls on Sun 30 Sep 2029"
+            },
+            {
+              "date": "2029-10-08",
+              "name": "Thanksgiving",
+              "note": null
+            },
+            {
+              "date": "2029-11-12",
+              "name": "Remembrance Day",
+              "note": "Observed; falls on Sun 11 Nov 2029"
+            },
+            {
+              "date": "2029-12-25",
+              "name": "Christmas Day",
+              "note": null
+            },
+            {
+              "date": "2029-12-26",
+              "name": "Boxing Day",
+              "note": null
+            }
+          ]
+        },
+        "au-nat": {
+          "verified": false,
+          "weekdays": 261,
+          "businessDays": 254,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 23,
+              "businessDays": 21
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 3,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 4,
+              "weekdays": 21,
+              "businessDays": 19
+            },
+            {
+              "month": 5,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 6,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 7,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 8,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 9,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 10,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 11,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 12,
+              "weekdays": 21,
+              "businessDays": 19
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2029-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2029-01-26",
+              "name": "Australia Day",
+              "note": null
+            },
+            {
+              "date": "2029-03-30",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2029-04-02",
+              "name": "Easter Monday",
+              "note": null
+            },
+            {
+              "date": "2029-04-25",
+              "name": "Anzac Day",
+              "note": null
+            },
+            {
+              "date": "2029-12-25",
+              "name": "Christmas Day",
+              "note": null
+            },
+            {
+              "date": "2029-12-26",
+              "name": "Boxing Day",
+              "note": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "year": 2030,
+      "regions": {
+        "us": {
+          "verified": false,
+          "weekdays": 261,
+          "businessDays": 250,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 23,
+              "businessDays": 21
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 19
+            },
+            {
+              "month": 3,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 4,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 5,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 6,
+              "weekdays": 20,
+              "businessDays": 19
+            },
+            {
+              "month": 7,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 8,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 9,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 10,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 11,
+              "weekdays": 21,
+              "businessDays": 19
+            },
+            {
+              "month": 12,
+              "weekdays": 22,
+              "businessDays": 21
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2030-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2030-01-21",
+              "name": "Martin Luther King Jr. Day",
+              "note": null
+            },
+            {
+              "date": "2030-02-18",
+              "name": "Washington's Birthday (Presidents' Day)",
+              "note": null
+            },
+            {
+              "date": "2030-05-27",
+              "name": "Memorial Day",
+              "note": null
+            },
+            {
+              "date": "2030-06-19",
+              "name": "Juneteenth National Independence Day",
+              "note": null
+            },
+            {
+              "date": "2030-07-04",
+              "name": "Independence Day",
+              "note": null
+            },
+            {
+              "date": "2030-09-02",
+              "name": "Labor Day",
+              "note": null
+            },
+            {
+              "date": "2030-10-14",
+              "name": "Columbus Day (Indigenous Peoples' Day)",
+              "note": null
+            },
+            {
+              "date": "2030-11-11",
+              "name": "Veterans Day",
+              "note": null
+            },
+            {
+              "date": "2030-11-28",
+              "name": "Thanksgiving Day",
+              "note": null
+            },
+            {
+              "date": "2030-12-25",
+              "name": "Christmas Day",
+              "note": null
+            }
+          ]
+        },
+        "uk-eng": {
+          "verified": false,
+          "weekdays": 261,
+          "businessDays": 253,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 3,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 4,
+              "weekdays": 22,
+              "businessDays": 20
+            },
+            {
+              "month": 5,
+              "weekdays": 23,
+              "businessDays": 21
+            },
+            {
+              "month": 6,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 7,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 8,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 9,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 10,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 11,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 12,
+              "weekdays": 22,
+              "businessDays": 20
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2030-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2030-04-19",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2030-04-22",
+              "name": "Easter Monday",
+              "note": null
+            },
+            {
+              "date": "2030-05-06",
+              "name": "Early May bank holiday",
+              "note": null
+            },
+            {
+              "date": "2030-05-27",
+              "name": "Spring bank holiday",
+              "note": null
+            },
+            {
+              "date": "2030-08-26",
+              "name": "Summer bank holiday",
+              "note": null
+            },
+            {
+              "date": "2030-12-25",
+              "name": "Christmas Day",
+              "note": null
+            },
+            {
+              "date": "2030-12-26",
+              "name": "Boxing Day",
+              "note": null
+            }
+          ]
+        },
+        "uk-sct": {
+          "verified": false,
+          "weekdays": 261,
+          "businessDays": 252,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 23,
+              "businessDays": 21
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 3,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 4,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 5,
+              "weekdays": 23,
+              "businessDays": 21
+            },
+            {
+              "month": 6,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 7,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 8,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 9,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 10,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 11,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 12,
+              "weekdays": 22,
+              "businessDays": 19
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2030-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2030-01-02",
+              "name": "2 January",
+              "note": null
+            },
+            {
+              "date": "2030-04-19",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2030-05-06",
+              "name": "Early May bank holiday",
+              "note": null
+            },
+            {
+              "date": "2030-05-27",
+              "name": "Spring bank holiday",
+              "note": null
+            },
+            {
+              "date": "2030-08-05",
+              "name": "Summer bank holiday",
+              "note": null
+            },
+            {
+              "date": "2030-12-02",
+              "name": "St Andrew's Day",
+              "note": "Substitute day; falls on Sat 30 Nov 2030"
+            },
+            {
+              "date": "2030-12-25",
+              "name": "Christmas Day",
+              "note": null
+            },
+            {
+              "date": "2030-12-26",
+              "name": "Boxing Day",
+              "note": null
+            }
+          ]
+        },
+        "uk-ni": {
+          "verified": false,
+          "weekdays": 261,
+          "businessDays": 251,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 3,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 4,
+              "weekdays": 22,
+              "businessDays": 20
+            },
+            {
+              "month": 5,
+              "weekdays": 23,
+              "businessDays": 21
+            },
+            {
+              "month": 6,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 7,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 8,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 9,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 10,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 11,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 12,
+              "weekdays": 22,
+              "businessDays": 20
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2030-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2030-03-18",
+              "name": "St Patrick's Day",
+              "note": "Substitute day; falls on Sun 17 Mar 2030"
+            },
+            {
+              "date": "2030-04-19",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2030-04-22",
+              "name": "Easter Monday",
+              "note": null
+            },
+            {
+              "date": "2030-05-06",
+              "name": "Early May bank holiday",
+              "note": null
+            },
+            {
+              "date": "2030-05-27",
+              "name": "Spring bank holiday",
+              "note": null
+            },
+            {
+              "date": "2030-07-12",
+              "name": "Battle of the Boyne (Orangemen's Day)",
+              "note": null
+            },
+            {
+              "date": "2030-08-26",
+              "name": "Summer bank holiday",
+              "note": null
+            },
+            {
+              "date": "2030-12-25",
+              "name": "Christmas Day",
+              "note": null
+            },
+            {
+              "date": "2030-12-26",
+              "name": "Boxing Day",
+              "note": null
+            }
+          ]
+        },
+        "ca-fed": {
+          "verified": false,
+          "weekdays": 261,
+          "businessDays": 251,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 3,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 4,
+              "weekdays": 22,
+              "businessDays": 21
+            },
+            {
+              "month": 5,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 6,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 7,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 8,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 9,
+              "weekdays": 21,
+              "businessDays": 19
+            },
+            {
+              "month": 10,
+              "weekdays": 23,
+              "businessDays": 22
+            },
+            {
+              "month": 11,
+              "weekdays": 21,
+              "businessDays": 20
+            },
+            {
+              "month": 12,
+              "weekdays": 22,
+              "businessDays": 20
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2030-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2030-04-19",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2030-05-20",
+              "name": "Victoria Day",
+              "note": null
+            },
+            {
+              "date": "2030-07-01",
+              "name": "Canada Day",
+              "note": null
+            },
+            {
+              "date": "2030-09-02",
+              "name": "Labour Day",
+              "note": null
+            },
+            {
+              "date": "2030-09-30",
+              "name": "National Day for Truth and Reconciliation",
+              "note": null
+            },
+            {
+              "date": "2030-10-14",
+              "name": "Thanksgiving",
+              "note": null
+            },
+            {
+              "date": "2030-11-11",
+              "name": "Remembrance Day",
+              "note": null
+            },
+            {
+              "date": "2030-12-25",
+              "name": "Christmas Day",
+              "note": null
+            },
+            {
+              "date": "2030-12-26",
+              "name": "Boxing Day",
+              "note": null
+            }
+          ]
+        },
+        "au-nat": {
+          "verified": false,
+          "weekdays": 261,
+          "businessDays": 254,
+          "months": [
+            {
+              "month": 1,
+              "weekdays": 23,
+              "businessDays": 21
+            },
+            {
+              "month": 2,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 3,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 4,
+              "weekdays": 22,
+              "businessDays": 19
+            },
+            {
+              "month": 5,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 6,
+              "weekdays": 20,
+              "businessDays": 20
+            },
+            {
+              "month": 7,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 8,
+              "weekdays": 22,
+              "businessDays": 22
+            },
+            {
+              "month": 9,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 10,
+              "weekdays": 23,
+              "businessDays": 23
+            },
+            {
+              "month": 11,
+              "weekdays": 21,
+              "businessDays": 21
+            },
+            {
+              "month": 12,
+              "weekdays": 22,
+              "businessDays": 20
+            }
+          ],
+          "holidays": [
+            {
+              "date": "2030-01-01",
+              "name": "New Year's Day",
+              "note": null
+            },
+            {
+              "date": "2030-01-28",
+              "name": "Australia Day",
+              "note": "Substitute day; falls on Sat 26 Jan 2030"
+            },
+            {
+              "date": "2030-04-19",
+              "name": "Good Friday",
+              "note": null
+            },
+            {
+              "date": "2030-04-22",
+              "name": "Easter Monday",
+              "note": null
+            },
+            {
+              "date": "2030-04-25",
+              "name": "Anzac Day",
+              "note": null
+            },
+            {
+              "date": "2030-12-25",
+              "name": "Christmas Day",
+              "note": null
+            },
+            {
+              "date": "2030-12-26",
+              "name": "Boxing Day",
+              "note": null
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

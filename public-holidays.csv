@@ -1,0 +1,277 @@
+date,weekday,region,region_name,holiday,note,verified
+2026-01-01,Thursday,us,United States (federal),New Year's Day,,true
+2026-01-19,Monday,us,United States (federal),Martin Luther King Jr. Day,,true
+2026-02-16,Monday,us,United States (federal),Washington's Birthday (Presidents' Day),,true
+2026-05-25,Monday,us,United States (federal),Memorial Day,,true
+2026-06-19,Friday,us,United States (federal),Juneteenth National Independence Day,,true
+2026-07-03,Friday,us,United States (federal),Independence Day,Observed; falls on Sat 4 Jul 2026,true
+2026-09-07,Monday,us,United States (federal),Labor Day,,true
+2026-10-12,Monday,us,United States (federal),Columbus Day (Indigenous Peoples' Day),,true
+2026-11-11,Wednesday,us,United States (federal),Veterans Day,,true
+2026-11-26,Thursday,us,United States (federal),Thanksgiving Day,,true
+2026-12-25,Friday,us,United States (federal),Christmas Day,,true
+2026-01-01,Thursday,uk-eng,United Kingdom: England and Wales,New Year's Day,,true
+2026-04-03,Friday,uk-eng,United Kingdom: England and Wales,Good Friday,,true
+2026-04-06,Monday,uk-eng,United Kingdom: England and Wales,Easter Monday,,true
+2026-05-04,Monday,uk-eng,United Kingdom: England and Wales,Early May bank holiday,,true
+2026-05-25,Monday,uk-eng,United Kingdom: England and Wales,Spring bank holiday,,true
+2026-08-31,Monday,uk-eng,United Kingdom: England and Wales,Summer bank holiday,,true
+2026-12-25,Friday,uk-eng,United Kingdom: England and Wales,Christmas Day,,true
+2026-12-28,Monday,uk-eng,United Kingdom: England and Wales,Boxing Day,Substitute day; falls on Sat 26 Dec 2026,true
+2026-01-01,Thursday,uk-sct,United Kingdom: Scotland,New Year's Day,,true
+2026-01-02,Friday,uk-sct,United Kingdom: Scotland,2 January,,true
+2026-04-03,Friday,uk-sct,United Kingdom: Scotland,Good Friday,,true
+2026-05-04,Monday,uk-sct,United Kingdom: Scotland,Early May bank holiday,,true
+2026-05-25,Monday,uk-sct,United Kingdom: Scotland,Spring bank holiday,,true
+2026-06-15,Monday,uk-sct,United Kingdom: Scotland,World Cup bank holiday,,true
+2026-08-03,Monday,uk-sct,United Kingdom: Scotland,Summer bank holiday,,true
+2026-11-30,Monday,uk-sct,United Kingdom: Scotland,St Andrew's Day,,true
+2026-12-25,Friday,uk-sct,United Kingdom: Scotland,Christmas Day,,true
+2026-12-28,Monday,uk-sct,United Kingdom: Scotland,Boxing Day,Substitute day; falls on Sat 26 Dec 2026,true
+2026-01-01,Thursday,uk-ni,United Kingdom: Northern Ireland,New Year's Day,,true
+2026-03-17,Tuesday,uk-ni,United Kingdom: Northern Ireland,St Patrick's Day,,true
+2026-04-03,Friday,uk-ni,United Kingdom: Northern Ireland,Good Friday,,true
+2026-04-06,Monday,uk-ni,United Kingdom: Northern Ireland,Easter Monday,,true
+2026-05-04,Monday,uk-ni,United Kingdom: Northern Ireland,Early May bank holiday,,true
+2026-05-25,Monday,uk-ni,United Kingdom: Northern Ireland,Spring bank holiday,,true
+2026-07-13,Monday,uk-ni,United Kingdom: Northern Ireland,Battle of the Boyne (Orangemen's Day),Substitute day; falls on Sun 12 Jul 2026,true
+2026-08-31,Monday,uk-ni,United Kingdom: Northern Ireland,Summer bank holiday,,true
+2026-12-25,Friday,uk-ni,United Kingdom: Northern Ireland,Christmas Day,,true
+2026-12-28,Monday,uk-ni,United Kingdom: Northern Ireland,Boxing Day,Substitute day; falls on Sat 26 Dec 2026,true
+2026-01-01,Thursday,ca-fed,Canada (federal),New Year's Day,,true
+2026-04-03,Friday,ca-fed,Canada (federal),Good Friday,,true
+2026-05-18,Monday,ca-fed,Canada (federal),Victoria Day,,true
+2026-07-01,Wednesday,ca-fed,Canada (federal),Canada Day,,true
+2026-09-07,Monday,ca-fed,Canada (federal),Labour Day,,true
+2026-09-30,Wednesday,ca-fed,Canada (federal),National Day for Truth and Reconciliation,,true
+2026-10-12,Monday,ca-fed,Canada (federal),Thanksgiving,,true
+2026-11-11,Wednesday,ca-fed,Canada (federal),Remembrance Day,,true
+2026-12-25,Friday,ca-fed,Canada (federal),Christmas Day,,true
+2026-12-28,Monday,ca-fed,Canada (federal),Boxing Day,Observed; falls on Sat 26 Dec 2026,true
+2026-01-01,Thursday,au-nat,Australia (national),New Year's Day,,false
+2026-01-26,Monday,au-nat,Australia (national),Australia Day,,false
+2026-04-03,Friday,au-nat,Australia (national),Good Friday,,false
+2026-04-06,Monday,au-nat,Australia (national),Easter Monday,,false
+2026-04-25,Saturday,au-nat,Australia (national),Anzac Day,,false
+2026-12-25,Friday,au-nat,Australia (national),Christmas Day,,false
+2026-12-28,Monday,au-nat,Australia (national),Boxing Day,Substitute day; falls on Sat 26 Dec 2026,false
+2027-01-01,Friday,us,United States (federal),New Year's Day,,true
+2027-01-18,Monday,us,United States (federal),Martin Luther King Jr. Day,,true
+2027-02-15,Monday,us,United States (federal),Washington's Birthday (Presidents' Day),,true
+2027-05-31,Monday,us,United States (federal),Memorial Day,,true
+2027-06-18,Friday,us,United States (federal),Juneteenth National Independence Day,Observed; falls on Sat 19 Jun 2027,true
+2027-07-05,Monday,us,United States (federal),Independence Day,Observed; falls on Sun 4 Jul 2027,true
+2027-09-06,Monday,us,United States (federal),Labor Day,,true
+2027-10-11,Monday,us,United States (federal),Columbus Day (Indigenous Peoples' Day),,true
+2027-11-11,Thursday,us,United States (federal),Veterans Day,,true
+2027-11-25,Thursday,us,United States (federal),Thanksgiving Day,,true
+2027-12-24,Friday,us,United States (federal),Christmas Day,Observed; falls on Sat 25 Dec 2027,true
+2027-12-31,Friday,us,United States (federal),New Year's Day,Observed; falls on Sat 1 Jan 2028,true
+2027-01-01,Friday,uk-eng,United Kingdom: England and Wales,New Year's Day,,true
+2027-03-26,Friday,uk-eng,United Kingdom: England and Wales,Good Friday,,true
+2027-03-29,Monday,uk-eng,United Kingdom: England and Wales,Easter Monday,,true
+2027-05-03,Monday,uk-eng,United Kingdom: England and Wales,Early May bank holiday,,true
+2027-05-31,Monday,uk-eng,United Kingdom: England and Wales,Spring bank holiday,,true
+2027-08-30,Monday,uk-eng,United Kingdom: England and Wales,Summer bank holiday,,true
+2027-12-27,Monday,uk-eng,United Kingdom: England and Wales,Christmas Day,Substitute day; falls on Sat 25 Dec 2027,true
+2027-12-28,Tuesday,uk-eng,United Kingdom: England and Wales,Boxing Day,Substitute day; falls on Sun 26 Dec 2027,true
+2027-01-01,Friday,uk-sct,United Kingdom: Scotland,New Year's Day,,true
+2027-01-04,Monday,uk-sct,United Kingdom: Scotland,2 January,Substitute day; falls on Sat 2 Jan 2027,true
+2027-03-26,Friday,uk-sct,United Kingdom: Scotland,Good Friday,,true
+2027-05-03,Monday,uk-sct,United Kingdom: Scotland,Early May bank holiday,,true
+2027-05-31,Monday,uk-sct,United Kingdom: Scotland,Spring bank holiday,,true
+2027-08-02,Monday,uk-sct,United Kingdom: Scotland,Summer bank holiday,,true
+2027-11-30,Tuesday,uk-sct,United Kingdom: Scotland,St Andrew's Day,,true
+2027-12-27,Monday,uk-sct,United Kingdom: Scotland,Christmas Day,Substitute day; falls on Sat 25 Dec 2027,true
+2027-12-28,Tuesday,uk-sct,United Kingdom: Scotland,Boxing Day,Substitute day; falls on Sun 26 Dec 2027,true
+2027-01-01,Friday,uk-ni,United Kingdom: Northern Ireland,New Year's Day,,true
+2027-03-17,Wednesday,uk-ni,United Kingdom: Northern Ireland,St Patrick's Day,,true
+2027-03-26,Friday,uk-ni,United Kingdom: Northern Ireland,Good Friday,,true
+2027-03-29,Monday,uk-ni,United Kingdom: Northern Ireland,Easter Monday,,true
+2027-05-03,Monday,uk-ni,United Kingdom: Northern Ireland,Early May bank holiday,,true
+2027-05-31,Monday,uk-ni,United Kingdom: Northern Ireland,Spring bank holiday,,true
+2027-07-12,Monday,uk-ni,United Kingdom: Northern Ireland,Battle of the Boyne (Orangemen's Day),,true
+2027-08-30,Monday,uk-ni,United Kingdom: Northern Ireland,Summer bank holiday,,true
+2027-12-27,Monday,uk-ni,United Kingdom: Northern Ireland,Christmas Day,Substitute day; falls on Sat 25 Dec 2027,true
+2027-12-28,Tuesday,uk-ni,United Kingdom: Northern Ireland,Boxing Day,Substitute day; falls on Sun 26 Dec 2027,true
+2027-01-01,Friday,ca-fed,Canada (federal),New Year's Day,,false
+2027-03-26,Friday,ca-fed,Canada (federal),Good Friday,,false
+2027-05-24,Monday,ca-fed,Canada (federal),Victoria Day,,false
+2027-07-01,Thursday,ca-fed,Canada (federal),Canada Day,,false
+2027-09-06,Monday,ca-fed,Canada (federal),Labour Day,,false
+2027-09-30,Thursday,ca-fed,Canada (federal),National Day for Truth and Reconciliation,,false
+2027-10-11,Monday,ca-fed,Canada (federal),Thanksgiving,,false
+2027-11-11,Thursday,ca-fed,Canada (federal),Remembrance Day,,false
+2027-12-27,Monday,ca-fed,Canada (federal),Christmas Day,Observed; falls on Sat 25 Dec 2027,false
+2027-12-28,Tuesday,ca-fed,Canada (federal),Boxing Day,Observed; falls on Sun 26 Dec 2027,false
+2027-01-01,Friday,au-nat,Australia (national),New Year's Day,,false
+2027-01-26,Tuesday,au-nat,Australia (national),Australia Day,,false
+2027-03-26,Friday,au-nat,Australia (national),Good Friday,,false
+2027-03-29,Monday,au-nat,Australia (national),Easter Monday,,false
+2027-04-25,Sunday,au-nat,Australia (national),Anzac Day,,false
+2027-12-27,Monday,au-nat,Australia (national),Christmas Day,Substitute day; falls on Sat 25 Dec 2027,false
+2027-12-28,Tuesday,au-nat,Australia (national),Boxing Day,Substitute day; falls on Sun 26 Dec 2027,false
+2028-01-17,Monday,us,United States (federal),Martin Luther King Jr. Day,,false
+2028-02-21,Monday,us,United States (federal),Washington's Birthday (Presidents' Day),,false
+2028-05-29,Monday,us,United States (federal),Memorial Day,,false
+2028-06-19,Monday,us,United States (federal),Juneteenth National Independence Day,,false
+2028-07-04,Tuesday,us,United States (federal),Independence Day,,false
+2028-09-04,Monday,us,United States (federal),Labor Day,,false
+2028-10-09,Monday,us,United States (federal),Columbus Day (Indigenous Peoples' Day),,false
+2028-11-10,Friday,us,United States (federal),Veterans Day,Observed; falls on Sat 11 Nov 2028,false
+2028-11-23,Thursday,us,United States (federal),Thanksgiving Day,,false
+2028-12-25,Monday,us,United States (federal),Christmas Day,,false
+2028-01-03,Monday,uk-eng,United Kingdom: England and Wales,New Year's Day,Substitute day; falls on Sat 1 Jan 2028,false
+2028-04-14,Friday,uk-eng,United Kingdom: England and Wales,Good Friday,,false
+2028-04-17,Monday,uk-eng,United Kingdom: England and Wales,Easter Monday,,false
+2028-05-01,Monday,uk-eng,United Kingdom: England and Wales,Early May bank holiday,,false
+2028-05-29,Monday,uk-eng,United Kingdom: England and Wales,Spring bank holiday,,false
+2028-08-28,Monday,uk-eng,United Kingdom: England and Wales,Summer bank holiday,,false
+2028-12-25,Monday,uk-eng,United Kingdom: England and Wales,Christmas Day,,false
+2028-12-26,Tuesday,uk-eng,United Kingdom: England and Wales,Boxing Day,,false
+2028-01-03,Monday,uk-sct,United Kingdom: Scotland,New Year's Day,Substitute day; falls on Sat 1 Jan 2028,false
+2028-01-04,Tuesday,uk-sct,United Kingdom: Scotland,2 January,Substitute day; falls on Sun 2 Jan 2028,false
+2028-04-14,Friday,uk-sct,United Kingdom: Scotland,Good Friday,,false
+2028-05-01,Monday,uk-sct,United Kingdom: Scotland,Early May bank holiday,,false
+2028-05-29,Monday,uk-sct,United Kingdom: Scotland,Spring bank holiday,,false
+2028-08-07,Monday,uk-sct,United Kingdom: Scotland,Summer bank holiday,,false
+2028-11-30,Thursday,uk-sct,United Kingdom: Scotland,St Andrew's Day,,false
+2028-12-25,Monday,uk-sct,United Kingdom: Scotland,Christmas Day,,false
+2028-12-26,Tuesday,uk-sct,United Kingdom: Scotland,Boxing Day,,false
+2028-01-03,Monday,uk-ni,United Kingdom: Northern Ireland,New Year's Day,Substitute day; falls on Sat 1 Jan 2028,false
+2028-03-17,Friday,uk-ni,United Kingdom: Northern Ireland,St Patrick's Day,,false
+2028-04-14,Friday,uk-ni,United Kingdom: Northern Ireland,Good Friday,,false
+2028-04-17,Monday,uk-ni,United Kingdom: Northern Ireland,Easter Monday,,false
+2028-05-01,Monday,uk-ni,United Kingdom: Northern Ireland,Early May bank holiday,,false
+2028-05-29,Monday,uk-ni,United Kingdom: Northern Ireland,Spring bank holiday,,false
+2028-07-12,Wednesday,uk-ni,United Kingdom: Northern Ireland,Battle of the Boyne (Orangemen's Day),,false
+2028-08-28,Monday,uk-ni,United Kingdom: Northern Ireland,Summer bank holiday,,false
+2028-12-25,Monday,uk-ni,United Kingdom: Northern Ireland,Christmas Day,,false
+2028-12-26,Tuesday,uk-ni,United Kingdom: Northern Ireland,Boxing Day,,false
+2028-01-03,Monday,ca-fed,Canada (federal),New Year's Day,Observed; falls on Sat 1 Jan 2028,false
+2028-04-14,Friday,ca-fed,Canada (federal),Good Friday,,false
+2028-05-22,Monday,ca-fed,Canada (federal),Victoria Day,,false
+2028-07-03,Monday,ca-fed,Canada (federal),Canada Day,Observed; falls on Sat 1 Jul 2028,false
+2028-09-04,Monday,ca-fed,Canada (federal),Labour Day,,false
+2028-10-02,Monday,ca-fed,Canada (federal),National Day for Truth and Reconciliation,Observed; falls on Sat 30 Sep 2028,false
+2028-10-09,Monday,ca-fed,Canada (federal),Thanksgiving,,false
+2028-11-13,Monday,ca-fed,Canada (federal),Remembrance Day,Observed; falls on Sat 11 Nov 2028,false
+2028-12-25,Monday,ca-fed,Canada (federal),Christmas Day,,false
+2028-12-26,Tuesday,ca-fed,Canada (federal),Boxing Day,,false
+2028-01-03,Monday,au-nat,Australia (national),New Year's Day,Substitute day; falls on Sat 1 Jan 2028,false
+2028-01-26,Wednesday,au-nat,Australia (national),Australia Day,,false
+2028-04-14,Friday,au-nat,Australia (national),Good Friday,,false
+2028-04-17,Monday,au-nat,Australia (national),Easter Monday,,false
+2028-04-25,Tuesday,au-nat,Australia (national),Anzac Day,,false
+2028-12-25,Monday,au-nat,Australia (national),Christmas Day,,false
+2028-12-26,Tuesday,au-nat,Australia (national),Boxing Day,,false
+2029-01-01,Monday,us,United States (federal),New Year's Day,,false
+2029-01-15,Monday,us,United States (federal),Martin Luther King Jr. Day,,false
+2029-02-19,Monday,us,United States (federal),Washington's Birthday (Presidents' Day),,false
+2029-05-28,Monday,us,United States (federal),Memorial Day,,false
+2029-06-19,Tuesday,us,United States (federal),Juneteenth National Independence Day,,false
+2029-07-04,Wednesday,us,United States (federal),Independence Day,,false
+2029-09-03,Monday,us,United States (federal),Labor Day,,false
+2029-10-08,Monday,us,United States (federal),Columbus Day (Indigenous Peoples' Day),,false
+2029-11-12,Monday,us,United States (federal),Veterans Day,Observed; falls on Sun 11 Nov 2029,false
+2029-11-22,Thursday,us,United States (federal),Thanksgiving Day,,false
+2029-12-25,Tuesday,us,United States (federal),Christmas Day,,false
+2029-01-01,Monday,uk-eng,United Kingdom: England and Wales,New Year's Day,,false
+2029-03-30,Friday,uk-eng,United Kingdom: England and Wales,Good Friday,,false
+2029-04-02,Monday,uk-eng,United Kingdom: England and Wales,Easter Monday,,false
+2029-05-07,Monday,uk-eng,United Kingdom: England and Wales,Early May bank holiday,,false
+2029-05-28,Monday,uk-eng,United Kingdom: England and Wales,Spring bank holiday,,false
+2029-08-27,Monday,uk-eng,United Kingdom: England and Wales,Summer bank holiday,,false
+2029-12-25,Tuesday,uk-eng,United Kingdom: England and Wales,Christmas Day,,false
+2029-12-26,Wednesday,uk-eng,United Kingdom: England and Wales,Boxing Day,,false
+2029-01-01,Monday,uk-sct,United Kingdom: Scotland,New Year's Day,,false
+2029-01-02,Tuesday,uk-sct,United Kingdom: Scotland,2 January,,false
+2029-03-30,Friday,uk-sct,United Kingdom: Scotland,Good Friday,,false
+2029-05-07,Monday,uk-sct,United Kingdom: Scotland,Early May bank holiday,,false
+2029-05-28,Monday,uk-sct,United Kingdom: Scotland,Spring bank holiday,,false
+2029-08-06,Monday,uk-sct,United Kingdom: Scotland,Summer bank holiday,,false
+2029-11-30,Friday,uk-sct,United Kingdom: Scotland,St Andrew's Day,,false
+2029-12-25,Tuesday,uk-sct,United Kingdom: Scotland,Christmas Day,,false
+2029-12-26,Wednesday,uk-sct,United Kingdom: Scotland,Boxing Day,,false
+2029-01-01,Monday,uk-ni,United Kingdom: Northern Ireland,New Year's Day,,false
+2029-03-19,Monday,uk-ni,United Kingdom: Northern Ireland,St Patrick's Day,Substitute day; falls on Sat 17 Mar 2029,false
+2029-03-30,Friday,uk-ni,United Kingdom: Northern Ireland,Good Friday,,false
+2029-04-02,Monday,uk-ni,United Kingdom: Northern Ireland,Easter Monday,,false
+2029-05-07,Monday,uk-ni,United Kingdom: Northern Ireland,Early May bank holiday,,false
+2029-05-28,Monday,uk-ni,United Kingdom: Northern Ireland,Spring bank holiday,,false
+2029-07-12,Thursday,uk-ni,United Kingdom: Northern Ireland,Battle of the Boyne (Orangemen's Day),,false
+2029-08-27,Monday,uk-ni,United Kingdom: Northern Ireland,Summer bank holiday,,false
+2029-12-25,Tuesday,uk-ni,United Kingdom: Northern Ireland,Christmas Day,,false
+2029-12-26,Wednesday,uk-ni,United Kingdom: Northern Ireland,Boxing Day,,false
+2029-01-01,Monday,ca-fed,Canada (federal),New Year's Day,,false
+2029-03-30,Friday,ca-fed,Canada (federal),Good Friday,,false
+2029-05-21,Monday,ca-fed,Canada (federal),Victoria Day,,false
+2029-07-02,Monday,ca-fed,Canada (federal),Canada Day,Observed; falls on Sun 1 Jul 2029,false
+2029-09-03,Monday,ca-fed,Canada (federal),Labour Day,,false
+2029-10-01,Monday,ca-fed,Canada (federal),National Day for Truth and Reconciliation,Observed; falls on Sun 30 Sep 2029,false
+2029-10-08,Monday,ca-fed,Canada (federal),Thanksgiving,,false
+2029-11-12,Monday,ca-fed,Canada (federal),Remembrance Day,Observed; falls on Sun 11 Nov 2029,false
+2029-12-25,Tuesday,ca-fed,Canada (federal),Christmas Day,,false
+2029-12-26,Wednesday,ca-fed,Canada (federal),Boxing Day,,false
+2029-01-01,Monday,au-nat,Australia (national),New Year's Day,,false
+2029-01-26,Friday,au-nat,Australia (national),Australia Day,,false
+2029-03-30,Friday,au-nat,Australia (national),Good Friday,,false
+2029-04-02,Monday,au-nat,Australia (national),Easter Monday,,false
+2029-04-25,Wednesday,au-nat,Australia (national),Anzac Day,,false
+2029-12-25,Tuesday,au-nat,Australia (national),Christmas Day,,false
+2029-12-26,Wednesday,au-nat,Australia (national),Boxing Day,,false
+2030-01-01,Tuesday,us,United States (federal),New Year's Day,,false
+2030-01-21,Monday,us,United States (federal),Martin Luther King Jr. Day,,false
+2030-02-18,Monday,us,United States (federal),Washington's Birthday (Presidents' Day),,false
+2030-05-27,Monday,us,United States (federal),Memorial Day,,false
+2030-06-19,Wednesday,us,United States (federal),Juneteenth National Independence Day,,false
+2030-07-04,Thursday,us,United States (federal),Independence Day,,false
+2030-09-02,Monday,us,United States (federal),Labor Day,,false
+2030-10-14,Monday,us,United States (federal),Columbus Day (Indigenous Peoples' Day),,false
+2030-11-11,Monday,us,United States (federal),Veterans Day,,false
+2030-11-28,Thursday,us,United States (federal),Thanksgiving Day,,false
+2030-12-25,Wednesday,us,United States (federal),Christmas Day,,false
+2030-01-01,Tuesday,uk-eng,United Kingdom: England and Wales,New Year's Day,,false
+2030-04-19,Friday,uk-eng,United Kingdom: England and Wales,Good Friday,,false
+2030-04-22,Monday,uk-eng,United Kingdom: England and Wales,Easter Monday,,false
+2030-05-06,Monday,uk-eng,United Kingdom: England and Wales,Early May bank holiday,,false
+2030-05-27,Monday,uk-eng,United Kingdom: England and Wales,Spring bank holiday,,false
+2030-08-26,Monday,uk-eng,United Kingdom: England and Wales,Summer bank holiday,,false
+2030-12-25,Wednesday,uk-eng,United Kingdom: England and Wales,Christmas Day,,false
+2030-12-26,Thursday,uk-eng,United Kingdom: England and Wales,Boxing Day,,false
+2030-01-01,Tuesday,uk-sct,United Kingdom: Scotland,New Year's Day,,false
+2030-01-02,Wednesday,uk-sct,United Kingdom: Scotland,2 January,,false
+2030-04-19,Friday,uk-sct,United Kingdom: Scotland,Good Friday,,false
+2030-05-06,Monday,uk-sct,United Kingdom: Scotland,Early May bank holiday,,false
+2030-05-27,Monday,uk-sct,United Kingdom: Scotland,Spring bank holiday,,false
+2030-08-05,Monday,uk-sct,United Kingdom: Scotland,Summer bank holiday,,false
+2030-12-02,Monday,uk-sct,United Kingdom: Scotland,St Andrew's Day,Substitute day; falls on Sat 30 Nov 2030,false
+2030-12-25,Wednesday,uk-sct,United Kingdom: Scotland,Christmas Day,,false
+2030-12-26,Thursday,uk-sct,United Kingdom: Scotland,Boxing Day,,false
+2030-01-01,Tuesday,uk-ni,United Kingdom: Northern Ireland,New Year's Day,,false
+2030-03-18,Monday,uk-ni,United Kingdom: Northern Ireland,St Patrick's Day,Substitute day; falls on Sun 17 Mar 2030,false
+2030-04-19,Friday,uk-ni,United Kingdom: Northern Ireland,Good Friday,,false
+2030-04-22,Monday,uk-ni,United Kingdom: Northern Ireland,Easter Monday,,false
+2030-05-06,Monday,uk-ni,United Kingdom: Northern Ireland,Early May bank holiday,,false
+2030-05-27,Monday,uk-ni,United Kingdom: Northern Ireland,Spring bank holiday,,false
+2030-07-12,Friday,uk-ni,United Kingdom: Northern Ireland,Battle of the Boyne (Orangemen's Day),,false
+2030-08-26,Monday,uk-ni,United Kingdom: Northern Ireland,Summer bank holiday,,false
+2030-12-25,Wednesday,uk-ni,United Kingdom: Northern Ireland,Christmas Day,,false
+2030-12-26,Thursday,uk-ni,United Kingdom: Northern Ireland,Boxing Day,,false
+2030-01-01,Tuesday,ca-fed,Canada (federal),New Year's Day,,false
+2030-04-19,Friday,ca-fed,Canada (federal),Good Friday,,false
+2030-05-20,Monday,ca-fed,Canada (federal),Victoria Day,,false
+2030-07-01,Monday,ca-fed,Canada (federal),Canada Day,,false
+2030-09-02,Monday,ca-fed,Canada (federal),Labour Day,,false
+2030-09-30,Monday,ca-fed,Canada (federal),National Day for Truth and Reconciliation,,false
+2030-10-14,Monday,ca-fed,Canada (federal),Thanksgiving,,false
+2030-11-11,Monday,ca-fed,Canada (federal),Remembrance Day,,false
+2030-12-25,Wednesday,ca-fed,Canada (federal),Christmas Day,,false
+2030-12-26,Thursday,ca-fed,Canada (federal),Boxing Day,,false
+2030-01-01,Tuesday,au-nat,Australia (national),New Year's Day,,false
+2030-01-28,Monday,au-nat,Australia (national),Australia Day,Substitute day; falls on Sat 26 Jan 2030,false
+2030-04-19,Friday,au-nat,Australia (national),Good Friday,,false
+2030-04-22,Monday,au-nat,Australia (national),Easter Monday,,false
+2030-04-25,Thursday,au-nat,Australia (national),Anzac Day,,false
+2030-12-25,Wednesday,au-nat,Australia (national),Christmas Day,,false
+2030-12-26,Thursday,au-nat,Australia (national),Boxing Day,,false

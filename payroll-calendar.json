@@ -1,0 +1,3523 @@
+{
+  "source": "https://toolwix.com/business-days-calculator/",
+  "license": "CC-BY-4.0",
+  "weekend": [
+    "Saturday",
+    "Sunday"
+  ],
+  "checkedOn": "2026-11-30",
+  "verified": {
+    "us": [
+      2026,
+      2027
+    ],
+    "uk-eng": [
+      2026,
+      2027
+    ],
+    "uk-sct": [
+      2026,
+      2027
+    ],
+    "uk-ni": [
+      2026,
+      2027
+    ],
+    "ca-fed": [
+      2026
+    ],
+    "au-nat": []
+  },
+  "rule": "A payday that falls on a weekend or public holiday is paid on the previous business day (common convention, not law).",
+  "schedules": {
+    "weekly": "Every Friday",
+    "biweekly-a": "Every other Friday from 2026-01-02",
+    "biweekly-b": "Every other Friday from 2026-01-09"
+  },
+  "regions": {
+    "us": {
+      "name": "United States (federal)",
+      "years": [
+        {
+          "year": 2026,
+          "verified": true,
+          "countsVerified": true,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2026-01-02",
+              "lastBusinessDay": "2026-01-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2026-02-02",
+              "lastBusinessDay": "2026-02-27",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2026-03-02",
+              "lastBusinessDay": "2026-03-31",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2026-04-01",
+              "lastBusinessDay": "2026-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2026-05-01",
+              "lastBusinessDay": "2026-05-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2026-06-01",
+              "lastBusinessDay": "2026-06-30",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2026-07-01",
+              "lastBusinessDay": "2026-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2026-08-03",
+              "lastBusinessDay": "2026-08-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2026-09-01",
+              "lastBusinessDay": "2026-09-30",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2026-10-01",
+              "lastBusinessDay": "2026-10-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2026-11-02",
+              "lastBusinessDay": "2026-11-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2026-12-01",
+              "lastBusinessDay": "2026-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 53,
+          "biweeklyA": {
+            "firstPayday": "2026-01-02",
+            "scheduled": 26,
+            "paidInYear": 27
+          },
+          "biweeklyB": {
+            "firstPayday": "2026-01-09",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 3,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2026-06-19",
+              "pay": "2026-06-18",
+              "holiday": "Juneteenth National Independence Day"
+            },
+            {
+              "schedule": "weekly",
+              "scheduled": "2026-07-03",
+              "pay": "2026-07-02",
+              "holiday": "Independence Day"
+            },
+            {
+              "schedule": "weekly",
+              "scheduled": "2026-12-25",
+              "pay": "2026-12-24",
+              "holiday": "Christmas Day"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2026-06-19",
+              "pay": "2026-06-18",
+              "holiday": "Juneteenth National Independence Day"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2026-07-03",
+              "pay": "2026-07-02",
+              "holiday": "Independence Day"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2026-12-25",
+              "pay": "2026-12-24",
+              "holiday": "Christmas Day"
+            }
+          ]
+        },
+        {
+          "year": 2027,
+          "verified": true,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2027-01-04",
+              "lastBusinessDay": "2027-01-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2027-02-01",
+              "lastBusinessDay": "2027-02-26",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2027-03-01",
+              "lastBusinessDay": "2027-03-31",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2027-04-01",
+              "lastBusinessDay": "2027-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2027-05-03",
+              "lastBusinessDay": "2027-05-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2027-06-01",
+              "lastBusinessDay": "2027-06-30",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2027-07-01",
+              "lastBusinessDay": "2027-07-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2027-08-02",
+              "lastBusinessDay": "2027-08-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2027-09-01",
+              "lastBusinessDay": "2027-09-30",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2027-10-01",
+              "lastBusinessDay": "2027-10-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2027-11-01",
+              "lastBusinessDay": "2027-11-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2027-12-01",
+              "lastBusinessDay": "2027-12-30",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 53,
+          "has53Fridays": true,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2027-01-01",
+            "scheduled": 27,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2027-01-08",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": true,
+          "weeklyPaydaysMoved": 4,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2027-01-01",
+              "pay": "2026-12-31",
+              "holiday": "New Year's Day"
+            },
+            {
+              "schedule": "weekly",
+              "scheduled": "2027-06-18",
+              "pay": "2027-06-17",
+              "holiday": "Juneteenth National Independence Day"
+            },
+            {
+              "schedule": "weekly",
+              "scheduled": "2027-12-24",
+              "pay": "2027-12-23",
+              "holiday": "Christmas Day"
+            },
+            {
+              "schedule": "weekly",
+              "scheduled": "2027-12-31",
+              "pay": "2027-12-30",
+              "holiday": "New Year's Day"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2027-01-01",
+              "pay": "2026-12-31",
+              "holiday": "New Year's Day"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2027-06-18",
+              "pay": "2027-06-17",
+              "holiday": "Juneteenth National Independence Day"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2027-12-31",
+              "pay": "2027-12-30",
+              "holiday": "New Year's Day"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2027-12-24",
+              "pay": "2027-12-23",
+              "holiday": "Christmas Day"
+            }
+          ]
+        },
+        {
+          "year": 2028,
+          "verified": false,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2028-01-03",
+              "lastBusinessDay": "2028-01-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2028-02-01",
+              "lastBusinessDay": "2028-02-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2028-03-01",
+              "lastBusinessDay": "2028-03-31",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2028-04-03",
+              "lastBusinessDay": "2028-04-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2028-05-01",
+              "lastBusinessDay": "2028-05-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2028-06-01",
+              "lastBusinessDay": "2028-06-30",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2028-07-03",
+              "lastBusinessDay": "2028-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2028-08-01",
+              "lastBusinessDay": "2028-08-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2028-09-01",
+              "lastBusinessDay": "2028-09-29",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2028-10-02",
+              "lastBusinessDay": "2028-10-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2028-11-01",
+              "lastBusinessDay": "2028-11-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2028-12-01",
+              "lastBusinessDay": "2028-12-29",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2028-01-14",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2028-01-07",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 1,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2028-11-10",
+              "pay": "2028-11-09",
+              "holiday": "Veterans Day"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2028-11-10",
+              "pay": "2028-11-09",
+              "holiday": "Veterans Day"
+            }
+          ]
+        },
+        {
+          "year": 2029,
+          "verified": false,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2029-01-02",
+              "lastBusinessDay": "2029-01-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2029-02-01",
+              "lastBusinessDay": "2029-02-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2029-03-01",
+              "lastBusinessDay": "2029-03-30",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2029-04-02",
+              "lastBusinessDay": "2029-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2029-05-01",
+              "lastBusinessDay": "2029-05-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2029-06-01",
+              "lastBusinessDay": "2029-06-29",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2029-07-02",
+              "lastBusinessDay": "2029-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2029-08-01",
+              "lastBusinessDay": "2029-08-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2029-09-04",
+              "lastBusinessDay": "2029-09-28",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2029-10-01",
+              "lastBusinessDay": "2029-10-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2029-11-01",
+              "lastBusinessDay": "2029-11-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2029-12-03",
+              "lastBusinessDay": "2029-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2029-01-12",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2029-01-05",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 0,
+          "movedPaydays": []
+        },
+        {
+          "year": 2030,
+          "verified": false,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2030-01-02",
+              "lastBusinessDay": "2030-01-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2030-02-01",
+              "lastBusinessDay": "2030-02-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2030-03-01",
+              "lastBusinessDay": "2030-03-29",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2030-04-01",
+              "lastBusinessDay": "2030-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2030-05-01",
+              "lastBusinessDay": "2030-05-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2030-06-03",
+              "lastBusinessDay": "2030-06-28",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2030-07-01",
+              "lastBusinessDay": "2030-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2030-08-01",
+              "lastBusinessDay": "2030-08-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2030-09-03",
+              "lastBusinessDay": "2030-09-30",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2030-10-01",
+              "lastBusinessDay": "2030-10-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2030-11-01",
+              "lastBusinessDay": "2030-11-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2030-12-02",
+              "lastBusinessDay": "2030-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2030-01-11",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2030-01-04",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 0,
+          "movedPaydays": []
+        }
+      ]
+    },
+    "uk-eng": {
+      "name": "United Kingdom: England and Wales",
+      "years": [
+        {
+          "year": 2026,
+          "verified": true,
+          "countsVerified": true,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2026-01-02",
+              "lastBusinessDay": "2026-01-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2026-02-02",
+              "lastBusinessDay": "2026-02-27",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2026-03-02",
+              "lastBusinessDay": "2026-03-31",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2026-04-01",
+              "lastBusinessDay": "2026-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2026-05-01",
+              "lastBusinessDay": "2026-05-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2026-06-01",
+              "lastBusinessDay": "2026-06-30",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2026-07-01",
+              "lastBusinessDay": "2026-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2026-08-03",
+              "lastBusinessDay": "2026-08-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2026-09-01",
+              "lastBusinessDay": "2026-09-30",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2026-10-01",
+              "lastBusinessDay": "2026-10-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2026-11-02",
+              "lastBusinessDay": "2026-11-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2026-12-01",
+              "lastBusinessDay": "2026-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 53,
+          "biweeklyA": {
+            "firstPayday": "2026-01-02",
+            "scheduled": 26,
+            "paidInYear": 27
+          },
+          "biweeklyB": {
+            "firstPayday": "2026-01-09",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 2,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2026-04-03",
+              "pay": "2026-04-02",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "weekly",
+              "scheduled": "2026-12-25",
+              "pay": "2026-12-24",
+              "holiday": "Christmas Day"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2026-04-03",
+              "pay": "2026-04-02",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2026-12-25",
+              "pay": "2026-12-24",
+              "holiday": "Christmas Day"
+            }
+          ]
+        },
+        {
+          "year": 2027,
+          "verified": true,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2027-01-04",
+              "lastBusinessDay": "2027-01-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2027-02-01",
+              "lastBusinessDay": "2027-02-26",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2027-03-01",
+              "lastBusinessDay": "2027-03-31",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2027-04-01",
+              "lastBusinessDay": "2027-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2027-05-04",
+              "lastBusinessDay": "2027-05-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2027-06-01",
+              "lastBusinessDay": "2027-06-30",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2027-07-01",
+              "lastBusinessDay": "2027-07-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2027-08-02",
+              "lastBusinessDay": "2027-08-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2027-09-01",
+              "lastBusinessDay": "2027-09-30",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2027-10-01",
+              "lastBusinessDay": "2027-10-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2027-11-01",
+              "lastBusinessDay": "2027-11-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2027-12-01",
+              "lastBusinessDay": "2027-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 53,
+          "has53Fridays": true,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2027-01-01",
+            "scheduled": 27,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2027-01-08",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": true,
+          "weeklyPaydaysMoved": 2,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2027-01-01",
+              "pay": "2026-12-31",
+              "holiday": "New Year's Day"
+            },
+            {
+              "schedule": "weekly",
+              "scheduled": "2027-03-26",
+              "pay": "2027-03-25",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2027-01-01",
+              "pay": "2026-12-31",
+              "holiday": "New Year's Day"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2027-03-26",
+              "pay": "2027-03-25",
+              "holiday": "Good Friday"
+            }
+          ]
+        },
+        {
+          "year": 2028,
+          "verified": false,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2028-01-04",
+              "lastBusinessDay": "2028-01-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2028-02-01",
+              "lastBusinessDay": "2028-02-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2028-03-01",
+              "lastBusinessDay": "2028-03-31",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2028-04-03",
+              "lastBusinessDay": "2028-04-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2028-05-02",
+              "lastBusinessDay": "2028-05-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2028-06-01",
+              "lastBusinessDay": "2028-06-30",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2028-07-03",
+              "lastBusinessDay": "2028-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2028-08-01",
+              "lastBusinessDay": "2028-08-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2028-09-01",
+              "lastBusinessDay": "2028-09-29",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2028-10-02",
+              "lastBusinessDay": "2028-10-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2028-11-01",
+              "lastBusinessDay": "2028-11-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2028-12-01",
+              "lastBusinessDay": "2028-12-29",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2028-01-14",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2028-01-07",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 1,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2028-04-14",
+              "pay": "2028-04-13",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2028-04-14",
+              "pay": "2028-04-13",
+              "holiday": "Good Friday"
+            }
+          ]
+        },
+        {
+          "year": 2029,
+          "verified": false,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2029-01-02",
+              "lastBusinessDay": "2029-01-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2029-02-01",
+              "lastBusinessDay": "2029-02-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2029-03-01",
+              "lastBusinessDay": "2029-03-29",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2029-04-03",
+              "lastBusinessDay": "2029-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2029-05-01",
+              "lastBusinessDay": "2029-05-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2029-06-01",
+              "lastBusinessDay": "2029-06-29",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2029-07-02",
+              "lastBusinessDay": "2029-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2029-08-01",
+              "lastBusinessDay": "2029-08-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2029-09-03",
+              "lastBusinessDay": "2029-09-28",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2029-10-01",
+              "lastBusinessDay": "2029-10-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2029-11-01",
+              "lastBusinessDay": "2029-11-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2029-12-03",
+              "lastBusinessDay": "2029-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2029-01-12",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2029-01-05",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 1,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2029-03-30",
+              "pay": "2029-03-29",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2029-03-30",
+              "pay": "2029-03-29",
+              "holiday": "Good Friday"
+            }
+          ]
+        },
+        {
+          "year": 2030,
+          "verified": false,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2030-01-02",
+              "lastBusinessDay": "2030-01-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2030-02-01",
+              "lastBusinessDay": "2030-02-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2030-03-01",
+              "lastBusinessDay": "2030-03-29",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2030-04-01",
+              "lastBusinessDay": "2030-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2030-05-01",
+              "lastBusinessDay": "2030-05-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2030-06-03",
+              "lastBusinessDay": "2030-06-28",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2030-07-01",
+              "lastBusinessDay": "2030-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2030-08-01",
+              "lastBusinessDay": "2030-08-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2030-09-02",
+              "lastBusinessDay": "2030-09-30",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2030-10-01",
+              "lastBusinessDay": "2030-10-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2030-11-01",
+              "lastBusinessDay": "2030-11-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2030-12-02",
+              "lastBusinessDay": "2030-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2030-01-11",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2030-01-04",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 1,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2030-04-19",
+              "pay": "2030-04-18",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2030-04-19",
+              "pay": "2030-04-18",
+              "holiday": "Good Friday"
+            }
+          ]
+        }
+      ]
+    },
+    "uk-sct": {
+      "name": "United Kingdom: Scotland",
+      "years": [
+        {
+          "year": 2026,
+          "verified": true,
+          "countsVerified": true,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2026-01-05",
+              "lastBusinessDay": "2026-01-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2026-02-02",
+              "lastBusinessDay": "2026-02-27",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2026-03-02",
+              "lastBusinessDay": "2026-03-31",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2026-04-01",
+              "lastBusinessDay": "2026-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2026-05-01",
+              "lastBusinessDay": "2026-05-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2026-06-01",
+              "lastBusinessDay": "2026-06-30",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2026-07-01",
+              "lastBusinessDay": "2026-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2026-08-04",
+              "lastBusinessDay": "2026-08-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2026-09-01",
+              "lastBusinessDay": "2026-09-30",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2026-10-01",
+              "lastBusinessDay": "2026-10-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2026-11-02",
+              "lastBusinessDay": "2026-11-27",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2026-12-01",
+              "lastBusinessDay": "2026-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2026-01-02",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2026-01-09",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 3,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2026-01-02",
+              "pay": "2025-12-31",
+              "holiday": "2 January"
+            },
+            {
+              "schedule": "weekly",
+              "scheduled": "2026-04-03",
+              "pay": "2026-04-02",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "weekly",
+              "scheduled": "2026-12-25",
+              "pay": "2026-12-24",
+              "holiday": "Christmas Day"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2026-01-02",
+              "pay": "2025-12-31",
+              "holiday": "2 January"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2026-04-03",
+              "pay": "2026-04-02",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2026-12-25",
+              "pay": "2026-12-24",
+              "holiday": "Christmas Day"
+            }
+          ]
+        },
+        {
+          "year": 2027,
+          "verified": true,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2027-01-05",
+              "lastBusinessDay": "2027-01-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2027-02-01",
+              "lastBusinessDay": "2027-02-26",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2027-03-01",
+              "lastBusinessDay": "2027-03-31",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2027-04-01",
+              "lastBusinessDay": "2027-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2027-05-04",
+              "lastBusinessDay": "2027-05-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2027-06-01",
+              "lastBusinessDay": "2027-06-30",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2027-07-01",
+              "lastBusinessDay": "2027-07-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2027-08-03",
+              "lastBusinessDay": "2027-08-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2027-09-01",
+              "lastBusinessDay": "2027-09-30",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2027-10-01",
+              "lastBusinessDay": "2027-10-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2027-11-01",
+              "lastBusinessDay": "2027-11-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2027-12-01",
+              "lastBusinessDay": "2027-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 53,
+          "has53Fridays": true,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2027-01-01",
+            "scheduled": 27,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2027-01-08",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": true,
+          "weeklyPaydaysMoved": 2,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2027-01-01",
+              "pay": "2026-12-31",
+              "holiday": "New Year's Day"
+            },
+            {
+              "schedule": "weekly",
+              "scheduled": "2027-03-26",
+              "pay": "2027-03-25",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2027-01-01",
+              "pay": "2026-12-31",
+              "holiday": "New Year's Day"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2027-03-26",
+              "pay": "2027-03-25",
+              "holiday": "Good Friday"
+            }
+          ]
+        },
+        {
+          "year": 2028,
+          "verified": false,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2028-01-05",
+              "lastBusinessDay": "2028-01-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2028-02-01",
+              "lastBusinessDay": "2028-02-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2028-03-01",
+              "lastBusinessDay": "2028-03-31",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2028-04-03",
+              "lastBusinessDay": "2028-04-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2028-05-02",
+              "lastBusinessDay": "2028-05-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2028-06-01",
+              "lastBusinessDay": "2028-06-30",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2028-07-03",
+              "lastBusinessDay": "2028-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2028-08-01",
+              "lastBusinessDay": "2028-08-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2028-09-01",
+              "lastBusinessDay": "2028-09-29",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2028-10-02",
+              "lastBusinessDay": "2028-10-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2028-11-01",
+              "lastBusinessDay": "2028-11-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2028-12-01",
+              "lastBusinessDay": "2028-12-29",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2028-01-14",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2028-01-07",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 1,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2028-04-14",
+              "pay": "2028-04-13",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2028-04-14",
+              "pay": "2028-04-13",
+              "holiday": "Good Friday"
+            }
+          ]
+        },
+        {
+          "year": 2029,
+          "verified": false,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2029-01-03",
+              "lastBusinessDay": "2029-01-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2029-02-01",
+              "lastBusinessDay": "2029-02-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2029-03-01",
+              "lastBusinessDay": "2029-03-29",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2029-04-02",
+              "lastBusinessDay": "2029-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2029-05-01",
+              "lastBusinessDay": "2029-05-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2029-06-01",
+              "lastBusinessDay": "2029-06-29",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2029-07-02",
+              "lastBusinessDay": "2029-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2029-08-01",
+              "lastBusinessDay": "2029-08-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2029-09-03",
+              "lastBusinessDay": "2029-09-28",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2029-10-01",
+              "lastBusinessDay": "2029-10-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2029-11-01",
+              "lastBusinessDay": "2029-11-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2029-12-03",
+              "lastBusinessDay": "2029-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2029-01-12",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2029-01-05",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 2,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2029-03-30",
+              "pay": "2029-03-29",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "weekly",
+              "scheduled": "2029-11-30",
+              "pay": "2029-11-29",
+              "holiday": "St Andrew's Day"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2029-11-30",
+              "pay": "2029-11-29",
+              "holiday": "St Andrew's Day"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2029-03-30",
+              "pay": "2029-03-29",
+              "holiday": "Good Friday"
+            }
+          ]
+        },
+        {
+          "year": 2030,
+          "verified": false,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2030-01-03",
+              "lastBusinessDay": "2030-01-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2030-02-01",
+              "lastBusinessDay": "2030-02-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2030-03-01",
+              "lastBusinessDay": "2030-03-29",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2030-04-01",
+              "lastBusinessDay": "2030-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2030-05-01",
+              "lastBusinessDay": "2030-05-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2030-06-03",
+              "lastBusinessDay": "2030-06-28",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2030-07-01",
+              "lastBusinessDay": "2030-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2030-08-01",
+              "lastBusinessDay": "2030-08-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2030-09-02",
+              "lastBusinessDay": "2030-09-30",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2030-10-01",
+              "lastBusinessDay": "2030-10-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2030-11-01",
+              "lastBusinessDay": "2030-11-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2030-12-03",
+              "lastBusinessDay": "2030-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2030-01-11",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2030-01-04",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 1,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2030-04-19",
+              "pay": "2030-04-18",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2030-04-19",
+              "pay": "2030-04-18",
+              "holiday": "Good Friday"
+            }
+          ]
+        }
+      ]
+    },
+    "uk-ni": {
+      "name": "United Kingdom: Northern Ireland",
+      "years": [
+        {
+          "year": 2026,
+          "verified": true,
+          "countsVerified": true,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2026-01-02",
+              "lastBusinessDay": "2026-01-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2026-02-02",
+              "lastBusinessDay": "2026-02-27",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2026-03-02",
+              "lastBusinessDay": "2026-03-31",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2026-04-01",
+              "lastBusinessDay": "2026-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2026-05-01",
+              "lastBusinessDay": "2026-05-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2026-06-01",
+              "lastBusinessDay": "2026-06-30",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2026-07-01",
+              "lastBusinessDay": "2026-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2026-08-03",
+              "lastBusinessDay": "2026-08-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2026-09-01",
+              "lastBusinessDay": "2026-09-30",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2026-10-01",
+              "lastBusinessDay": "2026-10-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2026-11-02",
+              "lastBusinessDay": "2026-11-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2026-12-01",
+              "lastBusinessDay": "2026-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 53,
+          "biweeklyA": {
+            "firstPayday": "2026-01-02",
+            "scheduled": 26,
+            "paidInYear": 27
+          },
+          "biweeklyB": {
+            "firstPayday": "2026-01-09",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 2,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2026-04-03",
+              "pay": "2026-04-02",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "weekly",
+              "scheduled": "2026-12-25",
+              "pay": "2026-12-24",
+              "holiday": "Christmas Day"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2026-04-03",
+              "pay": "2026-04-02",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2026-12-25",
+              "pay": "2026-12-24",
+              "holiday": "Christmas Day"
+            }
+          ]
+        },
+        {
+          "year": 2027,
+          "verified": true,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2027-01-04",
+              "lastBusinessDay": "2027-01-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2027-02-01",
+              "lastBusinessDay": "2027-02-26",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2027-03-01",
+              "lastBusinessDay": "2027-03-31",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2027-04-01",
+              "lastBusinessDay": "2027-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2027-05-04",
+              "lastBusinessDay": "2027-05-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2027-06-01",
+              "lastBusinessDay": "2027-06-30",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2027-07-01",
+              "lastBusinessDay": "2027-07-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2027-08-02",
+              "lastBusinessDay": "2027-08-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2027-09-01",
+              "lastBusinessDay": "2027-09-30",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2027-10-01",
+              "lastBusinessDay": "2027-10-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2027-11-01",
+              "lastBusinessDay": "2027-11-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2027-12-01",
+              "lastBusinessDay": "2027-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 53,
+          "has53Fridays": true,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2027-01-01",
+            "scheduled": 27,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2027-01-08",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": true,
+          "weeklyPaydaysMoved": 2,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2027-01-01",
+              "pay": "2026-12-31",
+              "holiday": "New Year's Day"
+            },
+            {
+              "schedule": "weekly",
+              "scheduled": "2027-03-26",
+              "pay": "2027-03-25",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2027-01-01",
+              "pay": "2026-12-31",
+              "holiday": "New Year's Day"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2027-03-26",
+              "pay": "2027-03-25",
+              "holiday": "Good Friday"
+            }
+          ]
+        },
+        {
+          "year": 2028,
+          "verified": false,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2028-01-04",
+              "lastBusinessDay": "2028-01-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2028-02-01",
+              "lastBusinessDay": "2028-02-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2028-03-01",
+              "lastBusinessDay": "2028-03-31",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2028-04-03",
+              "lastBusinessDay": "2028-04-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2028-05-02",
+              "lastBusinessDay": "2028-05-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2028-06-01",
+              "lastBusinessDay": "2028-06-30",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2028-07-03",
+              "lastBusinessDay": "2028-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2028-08-01",
+              "lastBusinessDay": "2028-08-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2028-09-01",
+              "lastBusinessDay": "2028-09-29",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2028-10-02",
+              "lastBusinessDay": "2028-10-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2028-11-01",
+              "lastBusinessDay": "2028-11-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2028-12-01",
+              "lastBusinessDay": "2028-12-29",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2028-01-14",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2028-01-07",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 2,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2028-03-17",
+              "pay": "2028-03-16",
+              "holiday": "St Patrick's Day"
+            },
+            {
+              "schedule": "weekly",
+              "scheduled": "2028-04-14",
+              "pay": "2028-04-13",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2028-03-17",
+              "pay": "2028-03-16",
+              "holiday": "St Patrick's Day"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2028-04-14",
+              "pay": "2028-04-13",
+              "holiday": "Good Friday"
+            }
+          ]
+        },
+        {
+          "year": 2029,
+          "verified": false,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2029-01-02",
+              "lastBusinessDay": "2029-01-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2029-02-01",
+              "lastBusinessDay": "2029-02-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2029-03-01",
+              "lastBusinessDay": "2029-03-29",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2029-04-03",
+              "lastBusinessDay": "2029-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2029-05-01",
+              "lastBusinessDay": "2029-05-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2029-06-01",
+              "lastBusinessDay": "2029-06-29",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2029-07-02",
+              "lastBusinessDay": "2029-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2029-08-01",
+              "lastBusinessDay": "2029-08-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2029-09-03",
+              "lastBusinessDay": "2029-09-28",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2029-10-01",
+              "lastBusinessDay": "2029-10-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2029-11-01",
+              "lastBusinessDay": "2029-11-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2029-12-03",
+              "lastBusinessDay": "2029-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2029-01-12",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2029-01-05",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 1,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2029-03-30",
+              "pay": "2029-03-29",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2029-03-30",
+              "pay": "2029-03-29",
+              "holiday": "Good Friday"
+            }
+          ]
+        },
+        {
+          "year": 2030,
+          "verified": false,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2030-01-02",
+              "lastBusinessDay": "2030-01-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2030-02-01",
+              "lastBusinessDay": "2030-02-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2030-03-01",
+              "lastBusinessDay": "2030-03-29",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2030-04-01",
+              "lastBusinessDay": "2030-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2030-05-01",
+              "lastBusinessDay": "2030-05-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2030-06-03",
+              "lastBusinessDay": "2030-06-28",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2030-07-01",
+              "lastBusinessDay": "2030-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2030-08-01",
+              "lastBusinessDay": "2030-08-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2030-09-02",
+              "lastBusinessDay": "2030-09-30",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2030-10-01",
+              "lastBusinessDay": "2030-10-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2030-11-01",
+              "lastBusinessDay": "2030-11-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2030-12-02",
+              "lastBusinessDay": "2030-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2030-01-11",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2030-01-04",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 2,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2030-04-19",
+              "pay": "2030-04-18",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "weekly",
+              "scheduled": "2030-07-12",
+              "pay": "2030-07-11",
+              "holiday": "Battle of the Boyne (Orangemen's Day)"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2030-04-19",
+              "pay": "2030-04-18",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2030-07-12",
+              "pay": "2030-07-11",
+              "holiday": "Battle of the Boyne (Orangemen's Day)"
+            }
+          ]
+        }
+      ]
+    },
+    "ca-fed": {
+      "name": "Canada (federal)",
+      "years": [
+        {
+          "year": 2026,
+          "verified": true,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2026-01-02",
+              "lastBusinessDay": "2026-01-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2026-02-02",
+              "lastBusinessDay": "2026-02-27",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2026-03-02",
+              "lastBusinessDay": "2026-03-31",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2026-04-01",
+              "lastBusinessDay": "2026-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2026-05-01",
+              "lastBusinessDay": "2026-05-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2026-06-01",
+              "lastBusinessDay": "2026-06-30",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2026-07-02",
+              "lastBusinessDay": "2026-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2026-08-03",
+              "lastBusinessDay": "2026-08-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2026-09-01",
+              "lastBusinessDay": "2026-09-29",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2026-10-01",
+              "lastBusinessDay": "2026-10-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2026-11-02",
+              "lastBusinessDay": "2026-11-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2026-12-01",
+              "lastBusinessDay": "2026-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 53,
+          "biweeklyA": {
+            "firstPayday": "2026-01-02",
+            "scheduled": 26,
+            "paidInYear": 27
+          },
+          "biweeklyB": {
+            "firstPayday": "2026-01-09",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 2,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2026-04-03",
+              "pay": "2026-04-02",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "weekly",
+              "scheduled": "2026-12-25",
+              "pay": "2026-12-24",
+              "holiday": "Christmas Day"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2026-04-03",
+              "pay": "2026-04-02",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2026-12-25",
+              "pay": "2026-12-24",
+              "holiday": "Christmas Day"
+            }
+          ]
+        },
+        {
+          "year": 2027,
+          "verified": false,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2027-01-04",
+              "lastBusinessDay": "2027-01-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2027-02-01",
+              "lastBusinessDay": "2027-02-26",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2027-03-01",
+              "lastBusinessDay": "2027-03-31",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2027-04-01",
+              "lastBusinessDay": "2027-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2027-05-03",
+              "lastBusinessDay": "2027-05-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2027-06-01",
+              "lastBusinessDay": "2027-06-30",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2027-07-02",
+              "lastBusinessDay": "2027-07-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2027-08-02",
+              "lastBusinessDay": "2027-08-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2027-09-01",
+              "lastBusinessDay": "2027-09-29",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2027-10-01",
+              "lastBusinessDay": "2027-10-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2027-11-01",
+              "lastBusinessDay": "2027-11-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2027-12-01",
+              "lastBusinessDay": "2027-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 53,
+          "has53Fridays": true,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2027-01-01",
+            "scheduled": 27,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2027-01-08",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": true,
+          "weeklyPaydaysMoved": 2,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2027-01-01",
+              "pay": "2026-12-31",
+              "holiday": "New Year's Day"
+            },
+            {
+              "schedule": "weekly",
+              "scheduled": "2027-03-26",
+              "pay": "2027-03-25",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2027-01-01",
+              "pay": "2026-12-31",
+              "holiday": "New Year's Day"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2027-03-26",
+              "pay": "2027-03-25",
+              "holiday": "Good Friday"
+            }
+          ]
+        },
+        {
+          "year": 2028,
+          "verified": false,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2028-01-04",
+              "lastBusinessDay": "2028-01-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2028-02-01",
+              "lastBusinessDay": "2028-02-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2028-03-01",
+              "lastBusinessDay": "2028-03-31",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2028-04-03",
+              "lastBusinessDay": "2028-04-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2028-05-01",
+              "lastBusinessDay": "2028-05-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2028-06-01",
+              "lastBusinessDay": "2028-06-30",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2028-07-04",
+              "lastBusinessDay": "2028-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2028-08-01",
+              "lastBusinessDay": "2028-08-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2028-09-01",
+              "lastBusinessDay": "2028-09-29",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2028-10-03",
+              "lastBusinessDay": "2028-10-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2028-11-01",
+              "lastBusinessDay": "2028-11-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2028-12-01",
+              "lastBusinessDay": "2028-12-29",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2028-01-14",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2028-01-07",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 1,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2028-04-14",
+              "pay": "2028-04-13",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2028-04-14",
+              "pay": "2028-04-13",
+              "holiday": "Good Friday"
+            }
+          ]
+        },
+        {
+          "year": 2029,
+          "verified": false,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2029-01-02",
+              "lastBusinessDay": "2029-01-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2029-02-01",
+              "lastBusinessDay": "2029-02-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2029-03-01",
+              "lastBusinessDay": "2029-03-29",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2029-04-02",
+              "lastBusinessDay": "2029-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2029-05-01",
+              "lastBusinessDay": "2029-05-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2029-06-01",
+              "lastBusinessDay": "2029-06-29",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2029-07-03",
+              "lastBusinessDay": "2029-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2029-08-01",
+              "lastBusinessDay": "2029-08-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2029-09-04",
+              "lastBusinessDay": "2029-09-28",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2029-10-02",
+              "lastBusinessDay": "2029-10-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2029-11-01",
+              "lastBusinessDay": "2029-11-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2029-12-03",
+              "lastBusinessDay": "2029-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2029-01-12",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2029-01-05",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 1,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2029-03-30",
+              "pay": "2029-03-29",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2029-03-30",
+              "pay": "2029-03-29",
+              "holiday": "Good Friday"
+            }
+          ]
+        },
+        {
+          "year": 2030,
+          "verified": false,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2030-01-02",
+              "lastBusinessDay": "2030-01-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2030-02-01",
+              "lastBusinessDay": "2030-02-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2030-03-01",
+              "lastBusinessDay": "2030-03-29",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2030-04-01",
+              "lastBusinessDay": "2030-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2030-05-01",
+              "lastBusinessDay": "2030-05-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2030-06-03",
+              "lastBusinessDay": "2030-06-28",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2030-07-02",
+              "lastBusinessDay": "2030-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2030-08-01",
+              "lastBusinessDay": "2030-08-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2030-09-03",
+              "lastBusinessDay": "2030-09-27",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2030-10-01",
+              "lastBusinessDay": "2030-10-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2030-11-01",
+              "lastBusinessDay": "2030-11-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2030-12-02",
+              "lastBusinessDay": "2030-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2030-01-11",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2030-01-04",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 1,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2030-04-19",
+              "pay": "2030-04-18",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2030-04-19",
+              "pay": "2030-04-18",
+              "holiday": "Good Friday"
+            }
+          ]
+        }
+      ]
+    },
+    "au-nat": {
+      "name": "Australia (national)",
+      "years": [
+        {
+          "year": 2026,
+          "verified": false,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2026-01-02",
+              "lastBusinessDay": "2026-01-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2026-02-02",
+              "lastBusinessDay": "2026-02-27",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2026-03-02",
+              "lastBusinessDay": "2026-03-31",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2026-04-01",
+              "lastBusinessDay": "2026-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2026-05-01",
+              "lastBusinessDay": "2026-05-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2026-06-01",
+              "lastBusinessDay": "2026-06-30",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2026-07-01",
+              "lastBusinessDay": "2026-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2026-08-03",
+              "lastBusinessDay": "2026-08-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2026-09-01",
+              "lastBusinessDay": "2026-09-30",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2026-10-01",
+              "lastBusinessDay": "2026-10-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2026-11-02",
+              "lastBusinessDay": "2026-11-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2026-12-01",
+              "lastBusinessDay": "2026-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 53,
+          "biweeklyA": {
+            "firstPayday": "2026-01-02",
+            "scheduled": 26,
+            "paidInYear": 27
+          },
+          "biweeklyB": {
+            "firstPayday": "2026-01-09",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 2,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2026-04-03",
+              "pay": "2026-04-02",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "weekly",
+              "scheduled": "2026-12-25",
+              "pay": "2026-12-24",
+              "holiday": "Christmas Day"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2026-04-03",
+              "pay": "2026-04-02",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2026-12-25",
+              "pay": "2026-12-24",
+              "holiday": "Christmas Day"
+            }
+          ]
+        },
+        {
+          "year": 2027,
+          "verified": false,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2027-01-04",
+              "lastBusinessDay": "2027-01-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2027-02-01",
+              "lastBusinessDay": "2027-02-26",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2027-03-01",
+              "lastBusinessDay": "2027-03-31",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2027-04-01",
+              "lastBusinessDay": "2027-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2027-05-03",
+              "lastBusinessDay": "2027-05-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2027-06-01",
+              "lastBusinessDay": "2027-06-30",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2027-07-01",
+              "lastBusinessDay": "2027-07-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2027-08-02",
+              "lastBusinessDay": "2027-08-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2027-09-01",
+              "lastBusinessDay": "2027-09-30",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2027-10-01",
+              "lastBusinessDay": "2027-10-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2027-11-01",
+              "lastBusinessDay": "2027-11-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2027-12-01",
+              "lastBusinessDay": "2027-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 53,
+          "has53Fridays": true,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2027-01-01",
+            "scheduled": 27,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2027-01-08",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": true,
+          "weeklyPaydaysMoved": 2,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2027-01-01",
+              "pay": "2026-12-31",
+              "holiday": "New Year's Day"
+            },
+            {
+              "schedule": "weekly",
+              "scheduled": "2027-03-26",
+              "pay": "2027-03-25",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2027-01-01",
+              "pay": "2026-12-31",
+              "holiday": "New Year's Day"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2027-03-26",
+              "pay": "2027-03-25",
+              "holiday": "Good Friday"
+            }
+          ]
+        },
+        {
+          "year": 2028,
+          "verified": false,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2028-01-04",
+              "lastBusinessDay": "2028-01-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2028-02-01",
+              "lastBusinessDay": "2028-02-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2028-03-01",
+              "lastBusinessDay": "2028-03-31",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2028-04-03",
+              "lastBusinessDay": "2028-04-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2028-05-01",
+              "lastBusinessDay": "2028-05-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2028-06-01",
+              "lastBusinessDay": "2028-06-30",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2028-07-03",
+              "lastBusinessDay": "2028-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2028-08-01",
+              "lastBusinessDay": "2028-08-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2028-09-01",
+              "lastBusinessDay": "2028-09-29",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2028-10-02",
+              "lastBusinessDay": "2028-10-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2028-11-01",
+              "lastBusinessDay": "2028-11-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2028-12-01",
+              "lastBusinessDay": "2028-12-29",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2028-01-14",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2028-01-07",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 1,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2028-04-14",
+              "pay": "2028-04-13",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2028-04-14",
+              "pay": "2028-04-13",
+              "holiday": "Good Friday"
+            }
+          ]
+        },
+        {
+          "year": 2029,
+          "verified": false,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2029-01-02",
+              "lastBusinessDay": "2029-01-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2029-02-01",
+              "lastBusinessDay": "2029-02-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2029-03-01",
+              "lastBusinessDay": "2029-03-29",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2029-04-03",
+              "lastBusinessDay": "2029-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2029-05-01",
+              "lastBusinessDay": "2029-05-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2029-06-01",
+              "lastBusinessDay": "2029-06-29",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2029-07-02",
+              "lastBusinessDay": "2029-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2029-08-01",
+              "lastBusinessDay": "2029-08-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2029-09-03",
+              "lastBusinessDay": "2029-09-28",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2029-10-01",
+              "lastBusinessDay": "2029-10-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2029-11-01",
+              "lastBusinessDay": "2029-11-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2029-12-03",
+              "lastBusinessDay": "2029-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2029-01-12",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2029-01-05",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 2,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2029-01-26",
+              "pay": "2029-01-25",
+              "holiday": "Australia Day"
+            },
+            {
+              "schedule": "weekly",
+              "scheduled": "2029-03-30",
+              "pay": "2029-03-29",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2029-01-26",
+              "pay": "2029-01-25",
+              "holiday": "Australia Day"
+            },
+            {
+              "schedule": "biweekly-b",
+              "scheduled": "2029-03-30",
+              "pay": "2029-03-29",
+              "holiday": "Good Friday"
+            }
+          ]
+        },
+        {
+          "year": 2030,
+          "verified": false,
+          "countsVerified": false,
+          "months": [
+            {
+              "month": 1,
+              "firstBusinessDay": "2030-01-02",
+              "lastBusinessDay": "2030-01-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 2,
+              "firstBusinessDay": "2030-02-01",
+              "lastBusinessDay": "2030-02-28",
+              "quarterEnd": null
+            },
+            {
+              "month": 3,
+              "firstBusinessDay": "2030-03-01",
+              "lastBusinessDay": "2030-03-29",
+              "quarterEnd": "Q1"
+            },
+            {
+              "month": 4,
+              "firstBusinessDay": "2030-04-01",
+              "lastBusinessDay": "2030-04-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 5,
+              "firstBusinessDay": "2030-05-01",
+              "lastBusinessDay": "2030-05-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 6,
+              "firstBusinessDay": "2030-06-03",
+              "lastBusinessDay": "2030-06-28",
+              "quarterEnd": "Q2"
+            },
+            {
+              "month": 7,
+              "firstBusinessDay": "2030-07-01",
+              "lastBusinessDay": "2030-07-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 8,
+              "firstBusinessDay": "2030-08-01",
+              "lastBusinessDay": "2030-08-30",
+              "quarterEnd": null
+            },
+            {
+              "month": 9,
+              "firstBusinessDay": "2030-09-02",
+              "lastBusinessDay": "2030-09-30",
+              "quarterEnd": "Q3"
+            },
+            {
+              "month": 10,
+              "firstBusinessDay": "2030-10-01",
+              "lastBusinessDay": "2030-10-31",
+              "quarterEnd": null
+            },
+            {
+              "month": 11,
+              "firstBusinessDay": "2030-11-01",
+              "lastBusinessDay": "2030-11-29",
+              "quarterEnd": null
+            },
+            {
+              "month": 12,
+              "firstBusinessDay": "2030-12-02",
+              "lastBusinessDay": "2030-12-31",
+              "quarterEnd": "Q4"
+            }
+          ],
+          "fridays": 52,
+          "has53Fridays": false,
+          "weeklyPaidInYear": 52,
+          "biweeklyA": {
+            "firstPayday": "2030-01-11",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "biweeklyB": {
+            "firstPayday": "2030-01-04",
+            "scheduled": 26,
+            "paidInYear": 26
+          },
+          "has27Biweekly": false,
+          "weeklyPaydaysMoved": 1,
+          "movedPaydays": [
+            {
+              "schedule": "weekly",
+              "scheduled": "2030-04-19",
+              "pay": "2030-04-18",
+              "holiday": "Good Friday"
+            },
+            {
+              "schedule": "biweekly-a",
+              "scheduled": "2030-04-19",
+              "pay": "2030-04-18",
+              "holiday": "Good Friday"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,361 @@
+year,month,month_name,quarter_end,region,region_name,first_business_day,first_business_weekday,last_business_day,last_business_weekday,verified
+2026,1,January,,us,United States (federal),2026-01-02,Friday,2026-01-30,Friday,true
+2026,2,February,,us,United States (federal),2026-02-02,Monday,2026-02-27,Friday,true
+2026,3,March,Q1,us,United States (federal),2026-03-02,Monday,2026-03-31,Tuesday,true
+2026,4,April,,us,United States (federal),2026-04-01,Wednesday,2026-04-30,Thursday,true
+2026,5,May,,us,United States (federal),2026-05-01,Friday,2026-05-29,Friday,true
+2026,6,June,Q2,us,United States (federal),2026-06-01,Monday,2026-06-30,Tuesday,true
+2026,7,July,,us,United States (federal),2026-07-01,Wednesday,2026-07-31,Friday,true
+2026,8,August,,us,United States (federal),2026-08-03,Monday,2026-08-31,Monday,true
+2026,9,September,Q3,us,United States (federal),2026-09-01,Tuesday,2026-09-30,Wednesday,true
+2026,10,October,,us,United States (federal),2026-10-01,Thursday,2026-10-30,Friday,true
+2026,11,November,,us,United States (federal),2026-11-02,Monday,2026-11-30,Monday,true
+2026,12,December,Q4,us,United States (federal),2026-12-01,Tuesday,2026-12-31,Thursday,true
+2027,1,January,,us,United States (federal),2027-01-04,Monday,2027-01-29,Friday,true
+2027,2,February,,us,United States (federal),2027-02-01,Monday,2027-02-26,Friday,true
+2027,3,March,Q1,us,United States (federal),2027-03-01,Monday,2027-03-31,Wednesday,true
+2027,4,April,,us,United States (federal),2027-04-01,Thursday,2027-04-30,Friday,true
+2027,5,May,,us,United States (federal),2027-05-03,Monday,2027-05-28,Friday,true
+2027,6,June,Q2,us,United States (federal),2027-06-01,Tuesday,2027-06-30,Wednesday,true
+2027,7,July,,us,United States (federal),2027-07-01,Thursday,2027-07-30,Friday,true
+2027,8,August,,us,United States (federal),2027-08-02,Monday,2027-08-31,Tuesday,true
+2027,9,September,Q3,us,United States (federal),2027-09-01,Wednesday,2027-09-30,Thursday,true
+2027,10,October,,us,United States (federal),2027-10-01,Friday,2027-10-29,Friday,true
+2027,11,November,,us,United States (federal),2027-11-01,Monday,2027-11-30,Tuesday,true
+2027,12,December,Q4,us,United States (federal),2027-12-01,Wednesday,2027-12-30,Thursday,true
+2028,1,January,,us,United States (federal),2028-01-03,Monday,2028-01-31,Monday,false
+2028,2,February,,us,United States (federal),2028-02-01,Tuesday,2028-02-29,Tuesday,false
+2028,3,March,Q1,us,United States (federal),2028-03-01,Wednesday,2028-03-31,Friday,false
+2028,4,April,,us,United States (federal),2028-04-03,Monday,2028-04-28,Friday,false
+2028,5,May,,us,United States (federal),2028-05-01,Monday,2028-05-31,Wednesday,false
+2028,6,June,Q2,us,United States (federal),2028-06-01,Thursday,2028-06-30,Friday,false
+2028,7,July,,us,United States (federal),2028-07-03,Monday,2028-07-31,Monday,false
+2028,8,August,,us,United States (federal),2028-08-01,Tuesday,2028-08-31,Thursday,false
+2028,9,September,Q3,us,United States (federal),2028-09-01,Friday,2028-09-29,Friday,false
+2028,10,October,,us,United States (federal),2028-10-02,Monday,2028-10-31,Tuesday,false
+2028,11,November,,us,United States (federal),2028-11-01,Wednesday,2028-11-30,Thursday,false
+2028,12,December,Q4,us,United States (federal),2028-12-01,Friday,2028-12-29,Friday,false
+2029,1,January,,us,United States (federal),2029-01-02,Tuesday,2029-01-31,Wednesday,false
+2029,2,February,,us,United States (federal),2029-02-01,Thursday,2029-02-28,Wednesday,false
+2029,3,March,Q1,us,United States (federal),2029-03-01,Thursday,2029-03-30,Friday,false
+2029,4,April,,us,United States (federal),2029-04-02,Monday,2029-04-30,Monday,false
+2029,5,May,,us,United States (federal),2029-05-01,Tuesday,2029-05-31,Thursday,false
+2029,6,June,Q2,us,United States (federal),2029-06-01,Friday,2029-06-29,Friday,false
+2029,7,July,,us,United States (federal),2029-07-02,Monday,2029-07-31,Tuesday,false
+2029,8,August,,us,United States (federal),2029-08-01,Wednesday,2029-08-31,Friday,false
+2029,9,September,Q3,us,United States (federal),2029-09-04,Tuesday,2029-09-28,Friday,false
+2029,10,October,,us,United States (federal),2029-10-01,Monday,2029-10-31,Wednesday,false
+2029,11,November,,us,United States (federal),2029-11-01,Thursday,2029-11-30,Friday,false
+2029,12,December,Q4,us,United States (federal),2029-12-03,Monday,2029-12-31,Monday,false
+2030,1,January,,us,United States (federal),2030-01-02,Wednesday,2030-01-31,Thursday,false
+2030,2,February,,us,United States (federal),2030-02-01,Friday,2030-02-28,Thursday,false
+2030,3,March,Q1,us,United States (federal),2030-03-01,Friday,2030-03-29,Friday,false
+2030,4,April,,us,United States (federal),2030-04-01,Monday,2030-04-30,Tuesday,false
+2030,5,May,,us,United States (federal),2030-05-01,Wednesday,2030-05-31,Friday,false
+2030,6,June,Q2,us,United States (federal),2030-06-03,Monday,2030-06-28,Friday,false
+2030,7,July,,us,United States (federal),2030-07-01,Monday,2030-07-31,Wednesday,false
+2030,8,August,,us,United States (federal),2030-08-01,Thursday,2030-08-30,Friday,false
+2030,9,September,Q3,us,United States (federal),2030-09-03,Tuesday,2030-09-30,Monday,false
+2030,10,October,,us,United States (federal),2030-10-01,Tuesday,2030-10-31,Thursday,false
+2030,11,November,,us,United States (federal),2030-11-01,Friday,2030-11-29,Friday,false
+2030,12,December,Q4,us,United States (federal),2030-12-02,Monday,2030-12-31,Tuesday,false
+2026,1,January,,uk-eng,United Kingdom: England and Wales,2026-01-02,Friday,2026-01-30,Friday,true
+2026,2,February,,uk-eng,United Kingdom: England and Wales,2026-02-02,Monday,2026-02-27,Friday,true
+2026,3,March,Q1,uk-eng,United Kingdom: England and Wales,2026-03-02,Monday,2026-03-31,Tuesday,true
+2026,4,April,,uk-eng,United Kingdom: England and Wales,2026-04-01,Wednesday,2026-04-30,Thursday,true
+2026,5,May,,uk-eng,United Kingdom: England and Wales,2026-05-01,Friday,2026-05-29,Friday,true
+2026,6,June,Q2,uk-eng,United Kingdom: England and Wales,2026-06-01,Monday,2026-06-30,Tuesday,true
+2026,7,July,,uk-eng,United Kingdom: England and Wales,2026-07-01,Wednesday,2026-07-31,Friday,true
+2026,8,August,,uk-eng,United Kingdom: England and Wales,2026-08-03,Monday,2026-08-28,Friday,true
+2026,9,September,Q3,uk-eng,United Kingdom: England and Wales,2026-09-01,Tuesday,2026-09-30,Wednesday,true
+2026,10,October,,uk-eng,United Kingdom: England and Wales,2026-10-01,Thursday,2026-10-30,Friday,true
+2026,11,November,,uk-eng,United Kingdom: England and Wales,2026-11-02,Monday,2026-11-30,Monday,true
+2026,12,December,Q4,uk-eng,United Kingdom: England and Wales,2026-12-01,Tuesday,2026-12-31,Thursday,true
+2027,1,January,,uk-eng,United Kingdom: England and Wales,2027-01-04,Monday,2027-01-29,Friday,true
+2027,2,February,,uk-eng,United Kingdom: England and Wales,2027-02-01,Monday,2027-02-26,Friday,true
+2027,3,March,Q1,uk-eng,United Kingdom: England and Wales,2027-03-01,Monday,2027-03-31,Wednesday,true
+2027,4,April,,uk-eng,United Kingdom: England and Wales,2027-04-01,Thursday,2027-04-30,Friday,true
+2027,5,May,,uk-eng,United Kingdom: England and Wales,2027-05-04,Tuesday,2027-05-28,Friday,true
+2027,6,June,Q2,uk-eng,United Kingdom: England and Wales,2027-06-01,Tuesday,2027-06-30,Wednesday,true
+2027,7,July,,uk-eng,United Kingdom: England and Wales,2027-07-01,Thursday,2027-07-30,Friday,true
+2027,8,August,,uk-eng,United Kingdom: England and Wales,2027-08-02,Monday,2027-08-31,Tuesday,true
+2027,9,September,Q3,uk-eng,United Kingdom: England and Wales,2027-09-01,Wednesday,2027-09-30,Thursday,true
+2027,10,October,,uk-eng,United Kingdom: England and Wales,2027-10-01,Friday,2027-10-29,Friday,true
+2027,11,November,,uk-eng,United Kingdom: England and Wales,2027-11-01,Monday,2027-11-30,Tuesday,true
+2027,12,December,Q4,uk-eng,United Kingdom: England and Wales,2027-12-01,Wednesday,2027-12-31,Friday,true
+2028,1,January,,uk-eng,United Kingdom: England and Wales,2028-01-04,Tuesday,2028-01-31,Monday,false
+2028,2,February,,uk-eng,United Kingdom: England and Wales,2028-02-01,Tuesday,2028-02-29,Tuesday,false
+2028,3,March,Q1,uk-eng,United Kingdom: England and Wales,2028-03-01,Wednesday,2028-03-31,Friday,false
+2028,4,April,,uk-eng,United Kingdom: England and Wales,2028-04-03,Monday,2028-04-28,Friday,false
+2028,5,May,,uk-eng,United Kingdom: England and Wales,2028-05-02,Tuesday,2028-05-31,Wednesday,false
+2028,6,June,Q2,uk-eng,United Kingdom: England and Wales,2028-06-01,Thursday,2028-06-30,Friday,false
+2028,7,July,,uk-eng,United Kingdom: England and Wales,2028-07-03,Monday,2028-07-31,Monday,false
+2028,8,August,,uk-eng,United Kingdom: England and Wales,2028-08-01,Tuesday,2028-08-31,Thursday,false
+2028,9,September,Q3,uk-eng,United Kingdom: England and Wales,2028-09-01,Friday,2028-09-29,Friday,false
+2028,10,October,,uk-eng,United Kingdom: England and Wales,2028-10-02,Monday,2028-10-31,Tuesday,false
+2028,11,November,,uk-eng,United Kingdom: England and Wales,2028-11-01,Wednesday,2028-11-30,Thursday,false
+2028,12,December,Q4,uk-eng,United Kingdom: England and Wales,2028-12-01,Friday,2028-12-29,Friday,false
+2029,1,January,,uk-eng,United Kingdom: England and Wales,2029-01-02,Tuesday,2029-01-31,Wednesday,false
+2029,2,February,,uk-eng,United Kingdom: England and Wales,2029-02-01,Thursday,2029-02-28,Wednesday,false
+2029,3,March,Q1,uk-eng,United Kingdom: England and Wales,2029-03-01,Thursday,2029-03-29,Thursday,false
+2029,4,April,,uk-eng,United Kingdom: England and Wales,2029-04-03,Tuesday,2029-04-30,Monday,false
+2029,5,May,,uk-eng,United Kingdom: England and Wales,2029-05-01,Tuesday,2029-05-31,Thursday,false
+2029,6,June,Q2,uk-eng,United Kingdom: England and Wales,2029-06-01,Friday,2029-06-29,Friday,false
+2029,7,July,,uk-eng,United Kingdom: England and Wales,2029-07-02,Monday,2029-07-31,Tuesday,false
+2029,8,August,,uk-eng,United Kingdom: England and Wales,2029-08-01,Wednesday,2029-08-31,Friday,false
+2029,9,September,Q3,uk-eng,United Kingdom: England and Wales,2029-09-03,Monday,2029-09-28,Friday,false
+2029,10,October,,uk-eng,United Kingdom: England and Wales,2029-10-01,Monday,2029-10-31,Wednesday,false
+2029,11,November,,uk-eng,United Kingdom: England and Wales,2029-11-01,Thursday,2029-11-30,Friday,false
+2029,12,December,Q4,uk-eng,United Kingdom: England and Wales,2029-12-03,Monday,2029-12-31,Monday,false
+2030,1,January,,uk-eng,United Kingdom: England and Wales,2030-01-02,Wednesday,2030-01-31,Thursday,false
+2030,2,February,,uk-eng,United Kingdom: England and Wales,2030-02-01,Friday,2030-02-28,Thursday,false
+2030,3,March,Q1,uk-eng,United Kingdom: England and Wales,2030-03-01,Friday,2030-03-29,Friday,false
+2030,4,April,,uk-eng,United Kingdom: England and Wales,2030-04-01,Monday,2030-04-30,Tuesday,false
+2030,5,May,,uk-eng,United Kingdom: England and Wales,2030-05-01,Wednesday,2030-05-31,Friday,false
+2030,6,June,Q2,uk-eng,United Kingdom: England and Wales,2030-06-03,Monday,2030-06-28,Friday,false
+2030,7,July,,uk-eng,United Kingdom: England and Wales,2030-07-01,Monday,2030-07-31,Wednesday,false
+2030,8,August,,uk-eng,United Kingdom: England and Wales,2030-08-01,Thursday,2030-08-30,Friday,false
+2030,9,September,Q3,uk-eng,United Kingdom: England and Wales,2030-09-02,Monday,2030-09-30,Monday,false
+2030,10,October,,uk-eng,United Kingdom: England and Wales,2030-10-01,Tuesday,2030-10-31,Thursday,false
+2030,11,November,,uk-eng,United Kingdom: England and Wales,2030-11-01,Friday,2030-11-29,Friday,false
+2030,12,December,Q4,uk-eng,United Kingdom: England and Wales,2030-12-02,Monday,2030-12-31,Tuesday,false
+2026,1,January,,uk-sct,United Kingdom: Scotland,2026-01-05,Monday,2026-01-30,Friday,true
+2026,2,February,,uk-sct,United Kingdom: Scotland,2026-02-02,Monday,2026-02-27,Friday,true
+2026,3,March,Q1,uk-sct,United Kingdom: Scotland,2026-03-02,Monday,2026-03-31,Tuesday,true
+2026,4,April,,uk-sct,United Kingdom: Scotland,2026-04-01,Wednesday,2026-04-30,Thursday,true
+2026,5,May,,uk-sct,United Kingdom: Scotland,2026-05-01,Friday,2026-05-29,Friday,true
+2026,6,June,Q2,uk-sct,United Kingdom: Scotland,2026-06-01,Monday,2026-06-30,Tuesday,true
+2026,7,July,,uk-sct,United Kingdom: Scotland,2026-07-01,Wednesday,2026-07-31,Friday,true
+2026,8,August,,uk-sct,United Kingdom: Scotland,2026-08-04,Tuesday,2026-08-31,Monday,true
+2026,9,September,Q3,uk-sct,United Kingdom: Scotland,2026-09-01,Tuesday,2026-09-30,Wednesday,true
+2026,10,October,,uk-sct,United Kingdom: Scotland,2026-10-01,Thursday,2026-10-30,Friday,true
+2026,11,November,,uk-sct,United Kingdom: Scotland,2026-11-02,Monday,2026-11-27,Friday,true
+2026,12,December,Q4,uk-sct,United Kingdom: Scotland,2026-12-01,Tuesday,2026-12-31,Thursday,true
+2027,1,January,,uk-sct,United Kingdom: Scotland,2027-01-05,Tuesday,2027-01-29,Friday,true
+2027,2,February,,uk-sct,United Kingdom: Scotland,2027-02-01,Monday,2027-02-26,Friday,true
+2027,3,March,Q1,uk-sct,United Kingdom: Scotland,2027-03-01,Monday,2027-03-31,Wednesday,true
+2027,4,April,,uk-sct,United Kingdom: Scotland,2027-04-01,Thursday,2027-04-30,Friday,true
+2027,5,May,,uk-sct,United Kingdom: Scotland,2027-05-04,Tuesday,2027-05-28,Friday,true
+2027,6,June,Q2,uk-sct,United Kingdom: Scotland,2027-06-01,Tuesday,2027-06-30,Wednesday,true
+2027,7,July,,uk-sct,United Kingdom: Scotland,2027-07-01,Thursday,2027-07-30,Friday,true
+2027,8,August,,uk-sct,United Kingdom: Scotland,2027-08-03,Tuesday,2027-08-31,Tuesday,true
+2027,9,September,Q3,uk-sct,United Kingdom: Scotland,2027-09-01,Wednesday,2027-09-30,Thursday,true
+2027,10,October,,uk-sct,United Kingdom: Scotland,2027-10-01,Friday,2027-10-29,Friday,true
+2027,11,November,,uk-sct,United Kingdom: Scotland,2027-11-01,Monday,2027-11-29,Monday,true
+2027,12,December,Q4,uk-sct,United Kingdom: Scotland,2027-12-01,Wednesday,2027-12-31,Friday,true
+2028,1,January,,uk-sct,United Kingdom: Scotland,2028-01-05,Wednesday,2028-01-31,Monday,false
+2028,2,February,,uk-sct,United Kingdom: Scotland,2028-02-01,Tuesday,2028-02-29,Tuesday,false
+2028,3,March,Q1,uk-sct,United Kingdom: Scotland,2028-03-01,Wednesday,2028-03-31,Friday,false
+2028,4,April,,uk-sct,United Kingdom: Scotland,2028-04-03,Monday,2028-04-28,Friday,false
+2028,5,May,,uk-sct,United Kingdom: Scotland,2028-05-02,Tuesday,2028-05-31,Wednesday,false
+2028,6,June,Q2,uk-sct,United Kingdom: Scotland,2028-06-01,Thursday,2028-06-30,Friday,false
+2028,7,July,,uk-sct,United Kingdom: Scotland,2028-07-03,Monday,2028-07-31,Monday,false
+2028,8,August,,uk-sct,United Kingdom: Scotland,2028-08-01,Tuesday,2028-08-31,Thursday,false
+2028,9,September,Q3,uk-sct,United Kingdom: Scotland,2028-09-01,Friday,2028-09-29,Friday,false
+2028,10,October,,uk-sct,United Kingdom: Scotland,2028-10-02,Monday,2028-10-31,Tuesday,false
+2028,11,November,,uk-sct,United Kingdom: Scotland,2028-11-01,Wednesday,2028-11-29,Wednesday,false
+2028,12,December,Q4,uk-sct,United Kingdom: Scotland,2028-12-01,Friday,2028-12-29,Friday,false
+2029,1,January,,uk-sct,United Kingdom: Scotland,2029-01-03,Wednesday,2029-01-31,Wednesday,false
+2029,2,February,,uk-sct,United Kingdom: Scotland,2029-02-01,Thursday,2029-02-28,Wednesday,false
+2029,3,March,Q1,uk-sct,United Kingdom: Scotland,2029-03-01,Thursday,2029-03-29,Thursday,false
+2029,4,April,,uk-sct,United Kingdom: Scotland,2029-04-02,Monday,2029-04-30,Monday,false
+2029,5,May,,uk-sct,United Kingdom: Scotland,2029-05-01,Tuesday,2029-05-31,Thursday,false
+2029,6,June,Q2,uk-sct,United Kingdom: Scotland,2029-06-01,Friday,2029-06-29,Friday,false
+2029,7,July,,uk-sct,United Kingdom: Scotland,2029-07-02,Monday,2029-07-31,Tuesday,false
+2029,8,August,,uk-sct,United Kingdom: Scotland,2029-08-01,Wednesday,2029-08-31,Friday,false
+2029,9,September,Q3,uk-sct,United Kingdom: Scotland,2029-09-03,Monday,2029-09-28,Friday,false
+2029,10,October,,uk-sct,United Kingdom: Scotland,2029-10-01,Monday,2029-10-31,Wednesday,false
+2029,11,November,,uk-sct,United Kingdom: Scotland,2029-11-01,Thursday,2029-11-29,Thursday,false
+2029,12,December,Q4,uk-sct,United Kingdom: Scotland,2029-12-03,Monday,2029-12-31,Monday,false
+2030,1,January,,uk-sct,United Kingdom: Scotland,2030-01-03,Thursday,2030-01-31,Thursday,false
+2030,2,February,,uk-sct,United Kingdom: Scotland,2030-02-01,Friday,2030-02-28,Thursday,false
+2030,3,March,Q1,uk-sct,United Kingdom: Scotland,2030-03-01,Friday,2030-03-29,Friday,false
+2030,4,April,,uk-sct,United Kingdom: Scotland,2030-04-01,Monday,2030-04-30,Tuesday,false
+2030,5,May,,uk-sct,United Kingdom: Scotland,2030-05-01,Wednesday,2030-05-31,Friday,false
+2030,6,June,Q2,uk-sct,United Kingdom: Scotland,2030-06-03,Monday,2030-06-28,Friday,false
+2030,7,July,,uk-sct,United Kingdom: Scotland,2030-07-01,Monday,2030-07-31,Wednesday,false
+2030,8,August,,uk-sct,United Kingdom: Scotland,2030-08-01,Thursday,2030-08-30,Friday,false
+2030,9,September,Q3,uk-sct,United Kingdom: Scotland,2030-09-02,Monday,2030-09-30,Monday,false
+2030,10,October,,uk-sct,United Kingdom: Scotland,2030-10-01,Tuesday,2030-10-31,Thursday,false
+2030,11,November,,uk-sct,United Kingdom: Scotland,2030-11-01,Friday,2030-11-29,Friday,false
+2030,12,December,Q4,uk-sct,United Kingdom: Scotland,2030-12-03,Tuesday,2030-12-31,Tuesday,false
+2026,1,January,,uk-ni,United Kingdom: Northern Ireland,2026-01-02,Friday,2026-01-30,Friday,true
+2026,2,February,,uk-ni,United Kingdom: Northern Ireland,2026-02-02,Monday,2026-02-27,Friday,true
+2026,3,March,Q1,uk-ni,United Kingdom: Northern Ireland,2026-03-02,Monday,2026-03-31,Tuesday,true
+2026,4,April,,uk-ni,United Kingdom: Northern Ireland,2026-04-01,Wednesday,2026-04-30,Thursday,true
+2026,5,May,,uk-ni,United Kingdom: Northern Ireland,2026-05-01,Friday,2026-05-29,Friday,true
+2026,6,June,Q2,uk-ni,United Kingdom: Northern Ireland,2026-06-01,Monday,2026-06-30,Tuesday,true
+2026,7,July,,uk-ni,United Kingdom: Northern Ireland,2026-07-01,Wednesday,2026-07-31,Friday,true
+2026,8,August,,uk-ni,United Kingdom: Northern Ireland,2026-08-03,Monday,2026-08-28,Friday,true
+2026,9,September,Q3,uk-ni,United Kingdom: Northern Ireland,2026-09-01,Tuesday,2026-09-30,Wednesday,true
+2026,10,October,,uk-ni,United Kingdom: Northern Ireland,2026-10-01,Thursday,2026-10-30,Friday,true
+2026,11,November,,uk-ni,United Kingdom: Northern Ireland,2026-11-02,Monday,2026-11-30,Monday,true
+2026,12,December,Q4,uk-ni,United Kingdom: Northern Ireland,2026-12-01,Tuesday,2026-12-31,Thursday,true
+2027,1,January,,uk-ni,United Kingdom: Northern Ireland,2027-01-04,Monday,2027-01-29,Friday,true
+2027,2,February,,uk-ni,United Kingdom: Northern Ireland,2027-02-01,Monday,2027-02-26,Friday,true
+2027,3,March,Q1,uk-ni,United Kingdom: Northern Ireland,2027-03-01,Monday,2027-03-31,Wednesday,true
+2027,4,April,,uk-ni,United Kingdom: Northern Ireland,2027-04-01,Thursday,2027-04-30,Friday,true
+2027,5,May,,uk-ni,United Kingdom: Northern Ireland,2027-05-04,Tuesday,2027-05-28,Friday,true
+2027,6,June,Q2,uk-ni,United Kingdom: Northern Ireland,2027-06-01,Tuesday,2027-06-30,Wednesday,true
+2027,7,July,,uk-ni,United Kingdom: Northern Ireland,2027-07-01,Thursday,2027-07-30,Friday,true
+2027,8,August,,uk-ni,United Kingdom: Northern Ireland,2027-08-02,Monday,2027-08-31,Tuesday,true
+2027,9,September,Q3,uk-ni,United Kingdom: Northern Ireland,2027-09-01,Wednesday,2027-09-30,Thursday,true
+2027,10,October,,uk-ni,United Kingdom: Northern Ireland,2027-10-01,Friday,2027-10-29,Friday,true
+2027,11,November,,uk-ni,United Kingdom: Northern Ireland,2027-11-01,Monday,2027-11-30,Tuesday,true
+2027,12,December,Q4,uk-ni,United Kingdom: Northern Ireland,2027-12-01,Wednesday,2027-12-31,Friday,true
+2028,1,January,,uk-ni,United Kingdom: Northern Ireland,2028-01-04,Tuesday,2028-01-31,Monday,false
+2028,2,February,,uk-ni,United Kingdom: Northern Ireland,2028-02-01,Tuesday,2028-02-29,Tuesday,false
+2028,3,March,Q1,uk-ni,United Kingdom: Northern Ireland,2028-03-01,Wednesday,2028-03-31,Friday,false
+2028,4,April,,uk-ni,United Kingdom: Northern Ireland,2028-04-03,Monday,2028-04-28,Friday,false
+2028,5,May,,uk-ni,United Kingdom: Northern Ireland,2028-05-02,Tuesday,2028-05-31,Wednesday,false
+2028,6,June,Q2,uk-ni,United Kingdom: Northern Ireland,2028-06-01,Thursday,2028-06-30,Friday,false
+2028,7,July,,uk-ni,United Kingdom: Northern Ireland,2028-07-03,Monday,2028-07-31,Monday,false
+2028,8,August,,uk-ni,United Kingdom: Northern Ireland,2028-08-01,Tuesday,2028-08-31,Thursday,false
+2028,9,September,Q3,uk-ni,United Kingdom: Northern Ireland,2028-09-01,Friday,2028-09-29,Friday,false
+2028,10,October,,uk-ni,United Kingdom: Northern Ireland,2028-10-02,Monday,2028-10-31,Tuesday,false
+2028,11,November,,uk-ni,United Kingdom: Northern Ireland,2028-11-01,Wednesday,2028-11-30,Thursday,false
+2028,12,December,Q4,uk-ni,United Kingdom: Northern Ireland,2028-12-01,Friday,2028-12-29,Friday,false
+2029,1,January,,uk-ni,United Kingdom: Northern Ireland,2029-01-02,Tuesday,2029-01-31,Wednesday,false
+2029,2,February,,uk-ni,United Kingdom: Northern Ireland,2029-02-01,Thursday,2029-02-28,Wednesday,false
+2029,3,March,Q1,uk-ni,United Kingdom: Northern Ireland,2029-03-01,Thursday,2029-03-29,Thursday,false
+2029,4,April,,uk-ni,United Kingdom: Northern Ireland,2029-04-03,Tuesday,2029-04-30,Monday,false
+2029,5,May,,uk-ni,United Kingdom: Northern Ireland,2029-05-01,Tuesday,2029-05-31,Thursday,false
+2029,6,June,Q2,uk-ni,United Kingdom: Northern Ireland,2029-06-01,Friday,2029-06-29,Friday,false
+2029,7,July,,uk-ni,United Kingdom: Northern Ireland,2029-07-02,Monday,2029-07-31,Tuesday,false
+2029,8,August,,uk-ni,United Kingdom: Northern Ireland,2029-08-01,Wednesday,2029-08-31,Friday,false
+2029,9,September,Q3,uk-ni,United Kingdom: Northern Ireland,2029-09-03,Monday,2029-09-28,Friday,false
+2029,10,October,,uk-ni,United Kingdom: Northern Ireland,2029-10-01,Monday,2029-10-31,Wednesday,false
+2029,11,November,,uk-ni,United Kingdom: Northern Ireland,2029-11-01,Thursday,2029-11-30,Friday,false
+2029,12,December,Q4,uk-ni,United Kingdom: Northern Ireland,2029-12-03,Monday,2029-12-31,Monday,false
+2030,1,January,,uk-ni,United Kingdom: Northern Ireland,2030-01-02,Wednesday,2030-01-31,Thursday,false
+2030,2,February,,uk-ni,United Kingdom: Northern Ireland,2030-02-01,Friday,2030-02-28,Thursday,false
+2030,3,March,Q1,uk-ni,United Kingdom: Northern Ireland,2030-03-01,Friday,2030-03-29,Friday,false
+2030,4,April,,uk-ni,United Kingdom: Northern Ireland,2030-04-01,Monday,2030-04-30,Tuesday,false
+2030,5,May,,uk-ni,United Kingdom: Northern Ireland,2030-05-01,Wednesday,2030-05-31,Friday,false
+2030,6,June,Q2,uk-ni,United Kingdom: Northern Ireland,2030-06-03,Monday,2030-06-28,Friday,false
+2030,7,July,,uk-ni,United Kingdom: Northern Ireland,2030-07-01,Monday,2030-07-31,Wednesday,false
+2030,8,August,,uk-ni,United Kingdom: Northern Ireland,2030-08-01,Thursday,2030-08-30,Friday,false
+2030,9,September,Q3,uk-ni,United Kingdom: Northern Ireland,2030-09-02,Monday,2030-09-30,Monday,false
+2030,10,October,,uk-ni,United Kingdom: Northern Ireland,2030-10-01,Tuesday,2030-10-31,Thursday,false
+2030,11,November,,uk-ni,United Kingdom: Northern Ireland,2030-11-01,Friday,2030-11-29,Friday,false
+2030,12,December,Q4,uk-ni,United Kingdom: Northern Ireland,2030-12-02,Monday,2030-12-31,Tuesday,false
+2026,1,January,,ca-fed,Canada (federal),2026-01-02,Friday,2026-01-30,Friday,true
+2026,2,February,,ca-fed,Canada (federal),2026-02-02,Monday,2026-02-27,Friday,true
+2026,3,March,Q1,ca-fed,Canada (federal),2026-03-02,Monday,2026-03-31,Tuesday,true
+2026,4,April,,ca-fed,Canada (federal),2026-04-01,Wednesday,2026-04-30,Thursday,true
+2026,5,May,,ca-fed,Canada (federal),2026-05-01,Friday,2026-05-29,Friday,true
+2026,6,June,Q2,ca-fed,Canada (federal),2026-06-01,Monday,2026-06-30,Tuesday,true
+2026,7,July,,ca-fed,Canada (federal),2026-07-02,Thursday,2026-07-31,Friday,true
+2026,8,August,,ca-fed,Canada (federal),2026-08-03,Monday,2026-08-31,Monday,true
+2026,9,September,Q3,ca-fed,Canada (federal),2026-09-01,Tuesday,2026-09-29,Tuesday,true
+2026,10,October,,ca-fed,Canada (federal),2026-10-01,Thursday,2026-10-30,Friday,true
+2026,11,November,,ca-fed,Canada (federal),2026-11-02,Monday,2026-11-30,Monday,true
+2026,12,December,Q4,ca-fed,Canada (federal),2026-12-01,Tuesday,2026-12-31,Thursday,true
+2027,1,January,,ca-fed,Canada (federal),2027-01-04,Monday,2027-01-29,Friday,false
+2027,2,February,,ca-fed,Canada (federal),2027-02-01,Monday,2027-02-26,Friday,false
+2027,3,March,Q1,ca-fed,Canada (federal),2027-03-01,Monday,2027-03-31,Wednesday,false
+2027,4,April,,ca-fed,Canada (federal),2027-04-01,Thursday,2027-04-30,Friday,false
+2027,5,May,,ca-fed,Canada (federal),2027-05-03,Monday,2027-05-31,Monday,false
+2027,6,June,Q2,ca-fed,Canada (federal),2027-06-01,Tuesday,2027-06-30,Wednesday,false
+2027,7,July,,ca-fed,Canada (federal),2027-07-02,Friday,2027-07-30,Friday,false
+2027,8,August,,ca-fed,Canada (federal),2027-08-02,Monday,2027-08-31,Tuesday,false
+2027,9,September,Q3,ca-fed,Canada (federal),2027-09-01,Wednesday,2027-09-29,Wednesday,false
+2027,10,October,,ca-fed,Canada (federal),2027-10-01,Friday,2027-10-29,Friday,false
+2027,11,November,,ca-fed,Canada (federal),2027-11-01,Monday,2027-11-30,Tuesday,false
+2027,12,December,Q4,ca-fed,Canada (federal),2027-12-01,Wednesday,2027-12-31,Friday,false
+2028,1,January,,ca-fed,Canada (federal),2028-01-04,Tuesday,2028-01-31,Monday,false
+2028,2,February,,ca-fed,Canada (federal),2028-02-01,Tuesday,2028-02-29,Tuesday,false
+2028,3,March,Q1,ca-fed,Canada (federal),2028-03-01,Wednesday,2028-03-31,Friday,false
+2028,4,April,,ca-fed,Canada (federal),2028-04-03,Monday,2028-04-28,Friday,false
+2028,5,May,,ca-fed,Canada (federal),2028-05-01,Monday,2028-05-31,Wednesday,false
+2028,6,June,Q2,ca-fed,Canada (federal),2028-06-01,Thursday,2028-06-30,Friday,false
+2028,7,July,,ca-fed,Canada (federal),2028-07-04,Tuesday,2028-07-31,Monday,false
+2028,8,August,,ca-fed,Canada (federal),2028-08-01,Tuesday,2028-08-31,Thursday,false
+2028,9,September,Q3,ca-fed,Canada (federal),2028-09-01,Friday,2028-09-29,Friday,false
+2028,10,October,,ca-fed,Canada (federal),2028-10-03,Tuesday,2028-10-31,Tuesday,false
+2028,11,November,,ca-fed,Canada (federal),2028-11-01,Wednesday,2028-11-30,Thursday,false
+2028,12,December,Q4,ca-fed,Canada (federal),2028-12-01,Friday,2028-12-29,Friday,false
+2029,1,January,,ca-fed,Canada (federal),2029-01-02,Tuesday,2029-01-31,Wednesday,false
+2029,2,February,,ca-fed,Canada (federal),2029-02-01,Thursday,2029-02-28,Wednesday,false
+2029,3,March,Q1,ca-fed,Canada (federal),2029-03-01,Thursday,2029-03-29,Thursday,false
+2029,4,April,,ca-fed,Canada (federal),2029-04-02,Monday,2029-04-30,Monday,false
+2029,5,May,,ca-fed,Canada (federal),2029-05-01,Tuesday,2029-05-31,Thursday,false
+2029,6,June,Q2,ca-fed,Canada (federal),2029-06-01,Friday,2029-06-29,Friday,false
+2029,7,July,,ca-fed,Canada (federal),2029-07-03,Tuesday,2029-07-31,Tuesday,false
+2029,8,August,,ca-fed,Canada (federal),2029-08-01,Wednesday,2029-08-31,Friday,false
+2029,9,September,Q3,ca-fed,Canada (federal),2029-09-04,Tuesday,2029-09-28,Friday,false
+2029,10,October,,ca-fed,Canada (federal),2029-10-02,Tuesday,2029-10-31,Wednesday,false
+2029,11,November,,ca-fed,Canada (federal),2029-11-01,Thursday,2029-11-30,Friday,false
+2029,12,December,Q4,ca-fed,Canada (federal),2029-12-03,Monday,2029-12-31,Monday,false
+2030,1,January,,ca-fed,Canada (federal),2030-01-02,Wednesday,2030-01-31,Thursday,false
+2030,2,February,,ca-fed,Canada (federal),2030-02-01,Friday,2030-02-28,Thursday,false
+2030,3,March,Q1,ca-fed,Canada (federal),2030-03-01,Friday,2030-03-29,Friday,false
+2030,4,April,,ca-fed,Canada (federal),2030-04-01,Monday,2030-04-30,Tuesday,false
+2030,5,May,,ca-fed,Canada (federal),2030-05-01,Wednesday,2030-05-31,Friday,false
+2030,6,June,Q2,ca-fed,Canada (federal),2030-06-03,Monday,2030-06-28,Friday,false
+2030,7,July,,ca-fed,Canada (federal),2030-07-02,Tuesday,2030-07-31,Wednesday,false
+2030,8,August,,ca-fed,Canada (federal),2030-08-01,Thursday,2030-08-30,Friday,false
+2030,9,September,Q3,ca-fed,Canada (federal),2030-09-03,Tuesday,2030-09-27,Friday,false
+2030,10,October,,ca-fed,Canada (federal),2030-10-01,Tuesday,2030-10-31,Thursday,false
+2030,11,November,,ca-fed,Canada (federal),2030-11-01,Friday,2030-11-29,Friday,false
+2030,12,December,Q4,ca-fed,Canada (federal),2030-12-02,Monday,2030-12-31,Tuesday,false
+2026,1,January,,au-nat,Australia (national),2026-01-02,Friday,2026-01-30,Friday,false
+2026,2,February,,au-nat,Australia (national),2026-02-02,Monday,2026-02-27,Friday,false
+2026,3,March,Q1,au-nat,Australia (national),2026-03-02,Monday,2026-03-31,Tuesday,false
+2026,4,April,,au-nat,Australia (national),2026-04-01,Wednesday,2026-04-30,Thursday,false
+2026,5,May,,au-nat,Australia (national),2026-05-01,Friday,2026-05-29,Friday,false
+2026,6,June,Q2,au-nat,Australia (national),2026-06-01,Monday,2026-06-30,Tuesday,false
+2026,7,July,,au-nat,Australia (national),2026-07-01,Wednesday,2026-07-31,Friday,false
+2026,8,August,,au-nat,Australia (national),2026-08-03,Monday,2026-08-31,Monday,false
+2026,9,September,Q3,au-nat,Australia (national),2026-09-01,Tuesday,2026-09-30,Wednesday,false
+2026,10,October,,au-nat,Australia (national),2026-10-01,Thursday,2026-10-30,Friday,false
+2026,11,November,,au-nat,Australia (national),2026-11-02,Monday,2026-11-30,Monday,false
+2026,12,December,Q4,au-nat,Australia (national),2026-12-01,Tuesday,2026-12-31,Thursday,false
+2027,1,January,,au-nat,Australia (national),2027-01-04,Monday,2027-01-29,Friday,false
+2027,2,February,,au-nat,Australia (national),2027-02-01,Monday,2027-02-26,Friday,false
+2027,3,March,Q1,au-nat,Australia (national),2027-03-01,Monday,2027-03-31,Wednesday,false
+2027,4,April,,au-nat,Australia (national),2027-04-01,Thursday,2027-04-30,Friday,false
+2027,5,May,,au-nat,Australia (national),2027-05-03,Monday,2027-05-31,Monday,false
+2027,6,June,Q2,au-nat,Australia (national),2027-06-01,Tuesday,2027-06-30,Wednesday,false
+2027,7,July,,au-nat,Australia (national),2027-07-01,Thursday,2027-07-30,Friday,false
+2027,8,August,,au-nat,Australia (national),2027-08-02,Monday,2027-08-31,Tuesday,false
+2027,9,September,Q3,au-nat,Australia (national),2027-09-01,Wednesday,2027-09-30,Thursday,false
+2027,10,October,,au-nat,Australia (national),2027-10-01,Friday,2027-10-29,Friday,false
+2027,11,November,,au-nat,Australia (national),2027-11-01,Monday,2027-11-30,Tuesday,false
+2027,12,December,Q4,au-nat,Australia (national),2027-12-01,Wednesday,2027-12-31,Friday,false
+2028,1,January,,au-nat,Australia (national),2028-01-04,Tuesday,2028-01-31,Monday,false
+2028,2,February,,au-nat,Australia (national),2028-02-01,Tuesday,2028-02-29,Tuesday,false
+2028,3,March,Q1,au-nat,Australia (national),2028-03-01,Wednesday,2028-03-31,Friday,false
+2028,4,April,,au-nat,Australia (national),2028-04-03,Monday,2028-04-28,Friday,false
+2028,5,May,,au-nat,Australia (national),2028-05-01,Monday,2028-05-31,Wednesday,false
+2028,6,June,Q2,au-nat,Australia (national),2028-06-01,Thursday,2028-06-30,Friday,false
+2028,7,July,,au-nat,Australia (national),2028-07-03,Monday,2028-07-31,Monday,false
+2028,8,August,,au-nat,Australia (national),2028-08-01,Tuesday,2028-08-31,Thursday,false
+2028,9,September,Q3,au-nat,Australia (national),2028-09-01,Friday,2028-09-29,Friday,false
+2028,10,October,,au-nat,Australia (national),2028-10-02,Monday,2028-10-31,Tuesday,false
+2028,11,November,,au-nat,Australia (national),2028-11-01,Wednesday,2028-11-30,Thursday,false
+2028,12,December,Q4,au-nat,Australia (national),2028-12-01,Friday,2028-12-29,Friday,false
+2029,1,January,,au-nat,Australia (national),2029-01-02,Tuesday,2029-01-31,Wednesday,false
+2029,2,February,,au-nat,Australia (national),2029-02-01,Thursday,2029-02-28,Wednesday,false
+2029,3,March,Q1,au-nat,Australia (national),2029-03-01,Thursday,2029-03-29,Thursday,false
+2029,4,April,,au-nat,Australia (national),2029-04-03,Tuesday,2029-04-30,Monday,false
+2029,5,May,,au-nat,Australia (national),2029-05-01,Tuesday,2029-05-31,Thursday,false
+2029,6,June,Q2,au-nat,Australia (national),2029-06-01,Friday,2029-06-29,Friday,false
+2029,7,July,,au-nat,Australia (national),2029-07-02,Monday,2029-07-31,Tuesday,false
+2029,8,August,,au-nat,Australia (national),2029-08-01,Wednesday,2029-08-31,Friday,false
+2029,9,September,Q3,au-nat,Australia (national),2029-09-03,Monday,2029-09-28,Friday,false
+2029,10,October,,au-nat,Australia (national),2029-10-01,Monday,2029-10-31,Wednesday,false
+2029,11,November,,au-nat,Australia (national),2029-11-01,Thursday,2029-11-30,Friday,false
+2029,12,December,Q4,au-nat,Australia (national),2029-12-03,Monday,2029-12-31,Monday,false
+2030,1,January,,au-nat,Australia (national),2030-01-02,Wednesday,2030-01-31,Thursday,false
+2030,2,February,,au-nat,Australia (national),2030-02-01,Friday,2030-02-28,Thursday,false
+2030,3,March,Q1,au-nat,Australia (national),2030-03-01,Friday,2030-03-29,Friday,false
+2030,4,April,,au-nat,Australia (national),2030-04-01,Monday,2030-04-30,Tuesday,false
+2030,5,May,,au-nat,Australia (national),2030-05-01,Wednesday,2030-05-31,Friday,false
+2030,6,June,Q2,au-nat,Australia (national),2030-06-03,Monday,2030-06-28,Friday,false
+2030,7,July,,au-nat,Australia (national),2030-07-01,Monday,2030-07-31,Wednesday,false
+2030,8,August,,au-nat,Australia (national),2030-08-01,Thursday,2030-08-30,Friday,false
+2030,9,September,Q3,au-nat,Australia (national),2030-09-02,Monday,2030-09-30,Monday,false
+2030,10,October,,au-nat,Australia (national),2030-10-01,Tuesday,2030-10-31,Thursday,false
+2030,11,November,,au-nat,Australia (national),2030-11-01,Friday,2030-11-29,Friday,false
+2030,12,December,Q4,au-nat,Australia (national),2030-12-02,Monday,2030-12-31,Tuesday,false
