@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please credit this dataset as: Source: ToolWix, Business Days Calculator (https://toolwix.com/business-days-calculator/)"
+type: dataset
+title: "Business Days, Public Holidays and Payroll Calendar 2026-2030 (US, UK, Canada, Australia)"
+authors:
+  - name: ToolWix
+    website: "https://toolwix.com"
+license: CC-BY-4.0
+url: "https://toolwix.com/business-days-calculator/"
+repository-code: "https://github.com/toolwix/business-days-dataset"
+abstract: "The number of business days (working days) in every month and year from 2026 to 2030, the observed national public holidays, and a payroll calendar (first and last business day of each month and quarter, weekly and biweekly Friday paydays moved off holidays) for six regions:"
+keywords:
+  - "business-days"
+  - "working-days"
+  - "public-holidays"
+  - "bank-holidays"
+  - "calendar"
+  - "payroll"
+  - "payday"
