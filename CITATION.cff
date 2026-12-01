@@ -8,7 +8,7 @@ authors:
 license: CC-BY-4.0
 url: "https://toolwix.com/business-days-calculator/"
 repository-code: "https://github.com/toolwix/business-days-dataset"
-abstract: "![DOI](https://doi.org/10.5281/zenodo.24710395)"
+abstract: "The number of business days (working days) in every month and year from 2026 to 2030, the observed national public holidays, and a payroll calendar (first and last business day of each month and quarter, weekly and biweekly Friday paydays moved off holidays) for six regions:"
 keywords:
   - "business-days"
   - "working-days"
